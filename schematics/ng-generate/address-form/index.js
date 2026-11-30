@@ -36,7 +36,8 @@ function addFormModulesToModule(options) {
             (0, schematics_2.addModuleImportToModule)(host, modulePath, 'MatSelectModule', '@angular/material/select');
             (0, schematics_2.addModuleImportToModule)(host, modulePath, 'MatRadioModule', '@angular/material/radio');
             (0, schematics_2.addModuleImportToModule)(host, modulePath, 'MatCardModule', '@angular/material/card');
-            (0, schematics_2.addModuleImportToModule)(host, modulePath, 'ReactiveFormsModule', '@angular/forms');
+            (0, schematics_2.addModuleImportToModule)(host, modulePath, 'FormField', '@angular/forms/signals');
+            (0, schematics_2.addModuleImportToModule)(host, modulePath, 'FormRoot', '@angular/forms/signals');
         }
     };
 }
