@@ -58,7 +58,7 @@ interface MatTooltipDefaultOptions {
     /**
      * By default the tooltip attempts to detect whether the user's device is able to hover by
      * consulting the `Platform` provider that was created a long time ago and is based on
-     * some data points that may not be entirely accurate anymore (e.g. user agent string and
+     * data points that may not be entirely accurate anymore (e.g. user agent string and
      * Android/iOS-specific APIs), however changing them will break existing users. You can use this
      * config property to opt into a more modern detection mechanism.
      *
@@ -67,12 +67,16 @@ interface MatTooltipDefaultOptions {
      * - `false` - Default value. Detection is based on the `Platform` provider.
      * - `true` - The tooltip will use the `any-hover` media query for more accurate detection.
      * Note that this may break existing unit tests running in a headless browser.
-     * - `() => boolean` - If the automatic detection doesn't work properly in your case (e.g. the
-     * `any-hover` media query isn't supported) and you're able to detect more accurately, you can
-     * pass in a function that will be used for detection instead. It should return `true` if the
-     * device **has the ability to hover**, or `false` if it cannot.
+     * - `'hybrid'` - Enables hybrid mode for devices that support both mouse and touch input. Both
+     * mouse and touch events are bound, and synthetic mouse events originating from touch
+     * interactions are ignored via `sourceCapabilities.firesTouchEvents`.
+     * - `() => boolean | 'hybrid'` - If the automatic detection doesn't work properly in your case
+     * (e.g. the `any-hover` media query isn't supported) and you're able to detect more accurately,
+     * you can pass in a function that will be used for detection instead. It should return `true` if
+     * the device **has the ability to hover**, `false` if it cannot, or `'hybrid'` if it supports
+     * both mouse and touch input.
      */
-    detectHoverCapability?: boolean | (() => boolean);
+    detectHoverCapability?: boolean | 'hybrid' | (() => boolean | 'hybrid');
 }
 /**
  * CSS class that will be attached to the overlay panel.
@@ -166,6 +170,8 @@ declare class MatTooltip implements OnDestroy, AfterViewInit {
     private readonly _eventCleanups;
     /** Timer started at the last `touchstart` event. */
     private _touchstartTimeout;
+    /** Whether the currently-open tooltip was opened via a touch event. */
+    private _isOpenedByTouch;
     /** Emits when the component is destroyed. */
     private readonly _destroyed;
     /** Whether ngOnDestroyed has been called. */
@@ -223,7 +229,7 @@ declare class MatTooltip implements OnDestroy, AfterViewInit {
     private _setupPointerEnterEventsIfNeeded;
     private _setupPointerExitEventsIfNeeded;
     private _addListener;
-    private _isTouchPlatform;
+    private _getPointerMode;
     /** Disables the native browser gestures, based on how the tooltip has been configured. */
     private _disableNativeGesturesIfNecessary;
     /** Updates the tooltip's ARIA description based on it current state. */

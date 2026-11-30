@@ -154,6 +154,7 @@ class MatTooltip {
   }
   _eventCleanups = [];
   _touchstartTimeout = null;
+  _isOpenedByTouch = false;
   _destroyed = new Subject();
   _isDestroyed = false;
   constructor() {
@@ -290,6 +291,7 @@ class MatTooltip {
       this._overlayRef.detach();
     }
     this._tooltipInstance = null;
+    this._isOpenedByTouch = false;
   }
   _updatePosition(overlayRef) {
     const position = overlayRef.getConfig().positionStrategy;
@@ -458,16 +460,22 @@ class MatTooltip {
     if (this._disabled || !this.message || !this._viewInitialized || this._eventCleanups.length) {
       return;
     }
-    if (!this._isTouchPlatform()) {
+    const mode = this._getPointerMode();
+    if (mode === 'mouse' || mode === 'hybrid') {
       this._addListener('mouseenter', event => {
-        this._setupPointerExitEventsIfNeeded();
-        let point = undefined;
-        if (event.x !== undefined && event.y !== undefined) {
-          point = event;
+        if (mode === 'hybrid' && isSyntheticMouseEvent(event)) {
+          return;
         }
-        this.show(undefined, point);
+        if (this._touchstartTimeout) {
+          clearTimeout(this._touchstartTimeout);
+          this._touchstartTimeout = null;
+        }
+        this._isOpenedByTouch = false;
+        this._setupPointerExitEventsIfNeeded(mode);
+        this.show(undefined, event.x !== undefined && event.y !== undefined ? event : undefined);
       });
-    } else if (this.touchGestures !== 'off') {
+    }
+    if ((mode === 'touch' || mode === 'hybrid') && this.touchGestures !== 'off') {
       this._disableNativeGesturesIfNecessary();
       this._addListener('touchstart', event => {
         const touch = event.targetTouches?.[0];
@@ -475,7 +483,7 @@ class MatTooltip {
           x: touch.clientX,
           y: touch.clientY
         } : undefined;
-        this._setupPointerExitEventsIfNeeded();
+        this._setupPointerExitEventsIfNeeded(mode);
         if (this._touchstartTimeout) {
           clearTimeout(this._touchstartTimeout);
         }
@@ -483,24 +491,28 @@ class MatTooltip {
         this._touchstartTimeout = setTimeout(() => {
           this._touchstartTimeout = null;
           this.show(undefined, origin);
+          this._isOpenedByTouch = !!this._tooltipInstance;
         }, this._defaultOptions?.touchLongPressShowDelay ?? DEFAULT_LONGPRESS_DELAY);
       });
     }
   }
-  _setupPointerExitEventsIfNeeded() {
+  _setupPointerExitEventsIfNeeded(mode) {
     if (this._pointerExitEventsInitialized) {
       return;
     }
     this._pointerExitEventsInitialized = true;
-    if (!this._isTouchPlatform()) {
+    if (mode === 'mouse' || mode === 'hybrid') {
       this._addListener('mouseleave', event => {
+        if (this._isOpenedByTouch || mode === 'hybrid' && isSyntheticMouseEvent(event)) {
+          return;
+        }
         const newTarget = event.relatedTarget;
         if (!newTarget || !this._overlayRef?.overlayElement.contains(newTarget)) {
           this.hide();
         }
       });
       this._addListener('wheel', event => {
-        if (this._isTooltipVisible()) {
+        if (!this._isOpenedByTouch && this._isTooltipVisible()) {
           const elementUnderPointer = this._document.elementFromPoint(event.clientX, event.clientY);
           const element = this._elementRef.nativeElement;
           if (elementUnderPointer !== element && !element.contains(elementUnderPointer)) {
@@ -508,11 +520,13 @@ class MatTooltip {
           }
         }
       });
-    } else if (this.touchGestures !== 'off') {
+    }
+    if ((mode === 'touch' || mode === 'hybrid') && this.touchGestures !== 'off') {
       this._disableNativeGesturesIfNecessary();
       const touchendListener = () => {
         if (this._touchstartTimeout) {
           clearTimeout(this._touchstartTimeout);
+          this._touchstartTimeout = null;
         }
         this.hide(this._defaultOptions?.touchendHideDelay);
       };
@@ -523,17 +537,24 @@ class MatTooltip {
   _addListener(name, listener) {
     this._eventCleanups.push(this._renderer.listen(this._elementRef.nativeElement, name, listener, passiveListenerOptions));
   }
-  _isTouchPlatform() {
+  _getPointerMode() {
     const detectHoverCapability = this._defaultOptions?.detectHoverCapability;
+    if (detectHoverCapability === 'hybrid') {
+      return 'hybrid';
+    }
     if (typeof detectHoverCapability === 'function') {
-      return !detectHoverCapability();
+      const capability = detectHoverCapability();
+      if (typeof capability === 'boolean') {
+        return capability ? 'mouse' : 'touch';
+      }
+      return capability;
     }
     if (this._platform.IOS || this._platform.ANDROID) {
-      return true;
+      return 'touch';
     } else if (!this._platform.isBrowser) {
-      return false;
+      return 'mouse';
     }
-    return !!detectHoverCapability && this._mediaMatcher.matchMedia('(any-hover: none)').matches;
+    return detectHoverCapability && this._mediaMatcher.matchMedia('(any-hover: none)').matches ? 'touch' : 'mouse';
   }
   _disableNativeGesturesIfNecessary() {
     const gestures = this.touchGestures;
@@ -843,6 +864,10 @@ i0.ɵɵngDeclareClassMetadata({
     }]
   }
 });
+function isSyntheticMouseEvent(event) {
+  const sourceCapabilities = event.sourceCapabilities;
+  return !!sourceCapabilities?.firesTouchEvents;
+}
 
 export { MAT_TOOLTIP_DEFAULT_OPTIONS, MAT_TOOLTIP_SCROLL_STRATEGY, MatTooltip, SCROLL_THROTTLE_MS, TOOLTIP_PANEL_CLASS, TooltipComponent, getMatTooltipInvalidPositionError };
 //# sourceMappingURL=_tooltip-chunk.mjs.map
