@@ -83,14 +83,18 @@ class MatDialogContainer extends CdkDialogContainer {
       state: 'closing',
       totalTime: this._exitAnimationDuration
     });
-    this._hostElement.classList.remove(OPEN_CLASS);
-    if (this._animationsEnabled) {
-      this._hostElement.style.setProperty(TRANSITION_DURATION_PROPERTY, `${this._exitAnimationDuration}ms`);
-      this._requestAnimationFrame(() => this._hostElement.classList.add(CLOSING_CLASS));
-      this._waitForAnimationToComplete(this._exitAnimationDuration, this._finishDialogClose);
-    } else {
+    if (!this._animationsEnabled) {
+      this._hostElement.classList.remove(OPEN_CLASS);
       Promise.resolve().then(() => this._finishDialogClose());
+      return;
     }
+    this._hostElement.style.setProperty(TRANSITION_DURATION_PROPERTY, `${this._exitAnimationDuration}ms`);
+    this._requestAnimationFrame(() => {
+      const classList = this._hostElement.classList;
+      classList.remove(OPEN_CLASS);
+      classList.add(CLOSING_CLASS);
+    });
+    this._waitForAnimationToComplete(this._exitAnimationDuration, this._finishDialogClose);
   }
   _updateActionSectionCount(delta) {
     this._actionSectionCount += delta;
