@@ -1,8 +1,8 @@
 import { trustedHTMLFromString } from '@angular/cdk/private';
-import * as i1 from '@angular/common/http';
+import { HttpClient } from '@angular/common/http';
 import * as i0 from '@angular/core';
-import { SecurityContext, DOCUMENT, Optional, Inject, Injectable } from '@angular/core';
-import * as i2 from '@angular/platform-browser';
+import { SecurityContext, DOCUMENT, ErrorHandler, Optional, Inject, Injectable } from '@angular/core';
+import { DomSanitizer } from '@angular/platform-browser';
 import { of, throwError, forkJoin } from 'rxjs';
 import { tap, map, catchError, finalize, share } from 'rxjs/operators';
 
@@ -302,25 +302,25 @@ class MatIconRegistry {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.0-rc.0",
+    version: "22.4.0-next.0",
     ngImport: i0,
     type: MatIconRegistry,
     deps: [{
-      token: i1.HttpClient,
+      token: HttpClient,
       optional: true
     }, {
-      token: i2.DomSanitizer
+      token: DomSanitizer
     }, {
       token: DOCUMENT,
       optional: true
     }, {
-      token: i0.ErrorHandler
+      token: ErrorHandler
     }],
     target: i0.ɵɵFactoryTarget.Injectable
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.3.0-rc.0",
+    version: "22.4.0-next.0",
     ngImport: i0,
     type: MatIconRegistry,
     providedIn: 'root'
@@ -328,7 +328,7 @@ class MatIconRegistry {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.0-rc.0",
+  version: "22.4.0-next.0",
   ngImport: i0,
   type: MatIconRegistry,
   decorators: [{
@@ -338,12 +338,12 @@ i0.ɵɵngDeclareClassMetadata({
     }]
   }],
   ctorParameters: () => [{
-    type: i1.HttpClient,
+    type: HttpClient,
     decorators: [{
       type: Optional
     }]
   }, {
-    type: i2.DomSanitizer
+    type: DomSanitizer
   }, {
     type: undefined,
     decorators: [{
@@ -353,7 +353,7 @@ i0.ɵɵngDeclareClassMetadata({
       args: [DOCUMENT]
     }]
   }, {
-    type: i0.ErrorHandler
+    type: ErrorHandler
   }]
 });
 function cloneSvg(svg) {
