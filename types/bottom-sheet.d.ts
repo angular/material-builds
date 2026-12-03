@@ -170,14 +170,14 @@ declare class MatBottomSheet implements OnDestroy {
      * @param config Extra configuration options.
      * @returns Reference to the newly-opened bottom sheet.
      */
-    open<T, D = any, R = any>(component: ComponentType<T>, config?: MatBottomSheetConfig<D>): MatBottomSheetRef<T, R>;
+    open<T, D = any, R = any>(component: ComponentType<T>, config?: Partial<MatBottomSheetConfig<D>>): MatBottomSheetRef<T, R>;
     /**
      * Opens a bottom sheet containing the given template.
      * @param template TemplateRef to instantiate as the bottom sheet content.
      * @param config Extra configuration options.
      * @returns Reference to the newly-opened bottom sheet.
      */
-    open<T, D = any, R = any>(template: TemplateRef<T>, config?: MatBottomSheetConfig<D>): MatBottomSheetRef<T, R>;
+    open<T, D = any, R = any>(template: TemplateRef<T>, config?: Partial<MatBottomSheetConfig<D>>): MatBottomSheetRef<T, R>;
     /**
      * Dismisses the currently-visible bottom sheet.
      * @param result Data to pass to the bottom sheet instance.

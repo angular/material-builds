@@ -270,7 +270,7 @@ declare class MatSnackBar implements OnDestroy {
      * @param component Component to be instantiated.
      * @param config Extra configuration for the snack bar.
      */
-    openFromComponent<T, D = any>(component: ComponentType<T>, config?: MatSnackBarConfig<D>): MatSnackBarRef<T>;
+    openFromComponent<T, D = any>(component: ComponentType<T>, config?: Partial<MatSnackBarConfig<D>>): MatSnackBarRef<T>;
     /**
      * Creates and dispatches a snack bar with a custom template for the content, removing any
      * currently opened snack bars.
@@ -278,14 +278,14 @@ declare class MatSnackBar implements OnDestroy {
      * @param template Template to be instantiated.
      * @param config Extra configuration for the snack bar.
      */
-    openFromTemplate(template: TemplateRef<any>, config?: MatSnackBarConfig): MatSnackBarRef<EmbeddedViewRef<any>>;
+    openFromTemplate(template: TemplateRef<any>, config?: Partial<MatSnackBarConfig>): MatSnackBarRef<EmbeddedViewRef<any>>;
     /**
      * Opens a snackbar with a message and an optional action.
      * @param message The message to show in the snackbar.
      * @param action The label for the snackbar action.
      * @param config Additional configuration options for the snackbar.
      */
-    open(message: string, action?: string, config?: MatSnackBarConfig): MatSnackBarRef<TextOnlySnackBar>;
+    open(message: string, action?: string, config?: Partial<MatSnackBarConfig>): MatSnackBarRef<TextOnlySnackBar>;
     /**
      * Dismisses the currently-visible snack bar.
      */
