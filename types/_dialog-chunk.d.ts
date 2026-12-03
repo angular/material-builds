@@ -309,15 +309,15 @@ declare class MatDialog implements OnDestroy {
      * @param config Extra configuration options.
      * @returns Reference to the newly-opened dialog.
      */
-    open<T, D = any, R = any>(component: ComponentType<T>, config?: MatDialogConfig<D>): MatDialogRef<T, R>;
+    open<T, D = any, R = any>(component: ComponentType<T>, config?: Partial<MatDialogConfig<D>>): MatDialogRef<T, R>;
     /**
      * Opens a modal dialog containing the given template.
      * @param template TemplateRef to instantiate as the dialog content.
      * @param config Extra configuration options.
      * @returns Reference to the newly-opened dialog.
      */
-    open<T, D = any, R = any>(template: TemplateRef<T>, config?: MatDialogConfig<D>): MatDialogRef<T, R>;
-    open<T, D = any, R = any>(template: ComponentType<T> | TemplateRef<T>, config?: MatDialogConfig<D>): MatDialogRef<T, R>;
+    open<T, D = any, R = any>(template: TemplateRef<T>, config?: Partial<MatDialogConfig<D>>): MatDialogRef<T, R>;
+    open<T, D = any, R = any>(template: ComponentType<T> | TemplateRef<T>, config?: Partial<MatDialogConfig<D>>): MatDialogRef<T, R>;
     /**
      * Closes all of the currently-open dialogs.
      */
