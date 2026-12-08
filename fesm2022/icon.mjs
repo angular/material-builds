@@ -23,6 +23,9 @@ const MAT_ICON_LOCATION = new InjectionToken('mat-icon-location', {
 const funcIriAttributes = ['clip-path', 'color-profile', 'src', 'cursor', 'fill', 'filter', 'marker', 'marker-start', 'marker-mid', 'marker-end', 'mask', 'stroke'];
 const funcIriAttributeSelector = funcIriAttributes.map(attr => `[${attr}]`).join(', ');
 const funcIriPattern = /^url\(['"]?#(.*?)['"]?\)$/;
+function escapeCssStringValue(value) {
+  return value.replace(/[\\']/g, '\\$&');
+}
 class MatIcon {
   _elementRef = inject(ElementRef);
   _iconRegistry = inject(MatIconRegistry);
@@ -181,10 +184,12 @@ class MatIcon {
   _prependPathToReferences(path) {
     const elements = this._elementsWithExternalReferences;
     const normalizedPath = path.startsWith('//') ? `/.${path}` : path;
+    const escapedPath = escapeCssStringValue(normalizedPath);
     if (elements) {
       elements.forEach((attrs, element) => {
         attrs.forEach(attr => {
-          element.setAttribute(attr.name, `url('${normalizedPath}#${attr.value}')`);
+          const escapedId = escapeCssStringValue(attr.value);
+          element.setAttribute(attr.name, `url('${escapedPath}#${escapedId}')`);
         });
       });
     }
