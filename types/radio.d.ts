@@ -3,10 +3,7 @@ import * as i0 from '@angular/core';
 import { InjectionToken, AfterContentInit, OnDestroy, EventEmitter, OnInit, AfterViewInit, DoCheck, ElementRef, QueryList } from '@angular/core';
 import { ControlValueAccessor } from '@angular/forms';
 import { ThemePalette } from './core.js';
-import { MatRippleModule } from './core.js';
 import * as i2 from '@angular/cdk/bidi';
-import './_ripple-chunk.js';
-import '@angular/cdk/platform';
 
 /** Change event object emitted by radio button and radio group. */
 declare class MatRadioChange<T = any> {
@@ -284,7 +281,7 @@ declare class MatRadioButton implements OnInit, AfterViewInit, DoCheck, OnDestro
 
 declare class MatRadioModule {
     static ɵfac: i0.ɵɵFactoryDeclaration<MatRadioModule, never>;
-    static ɵmod: i0.ɵɵNgModuleDeclaration<MatRadioModule, never, [typeof MatRippleModule, typeof MatRadioGroup, typeof MatRadioButton], [typeof i2.BidiModule, typeof MatRadioGroup, typeof MatRadioButton]>;
+    static ɵmod: i0.ɵɵNgModuleDeclaration<MatRadioModule, never, [typeof MatRadioGroup, typeof MatRadioButton], [typeof i2.BidiModule, typeof MatRadioGroup, typeof MatRadioButton]>;
     static ɵinj: i0.ɵɵInjectorDeclaration<MatRadioModule>;
 }
 

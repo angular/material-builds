@@ -1,4 +1,4 @@
-import { AriaDescriber, _IdGenerator, InteractivityChecker, A11yModule } from '@angular/cdk/a11y';
+import { AriaDescriber, _IdGenerator, InteractivityChecker } from '@angular/cdk/a11y';
 import * as i0 from '@angular/core';
 import { InjectionToken, inject, NgZone, ElementRef, Renderer2, DOCUMENT, booleanAttribute, ViewEncapsulation, Component, Input, Directive, NgModule } from '@angular/core';
 import { _CdkPrivateStyleLoader, _VisuallyHiddenLoader } from '@angular/cdk/private';
@@ -334,7 +334,7 @@ class MatBadgeModule {
     version: "22.4.0-next.0",
     ngImport: i0,
     type: MatBadgeModule,
-    imports: [A11yModule, MatBadge, _MatBadgeStyleLoader],
+    imports: [MatBadge, _MatBadgeStyleLoader],
     exports: [MatBadge, BidiModule]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -342,7 +342,7 @@ class MatBadgeModule {
     version: "22.4.0-next.0",
     ngImport: i0,
     type: MatBadgeModule,
-    imports: [A11yModule, BidiModule]
+    imports: [BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -353,7 +353,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [A11yModule, MatBadge, _MatBadgeStyleLoader],
+      imports: [MatBadge, _MatBadgeStyleLoader],
       exports: [MatBadge, BidiModule]
     }]
   }]

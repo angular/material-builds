@@ -1,8 +1,6 @@
 import { BidiModule } from '@angular/cdk/bidi';
 import * as i0 from '@angular/core';
 import { NgModule } from '@angular/core';
-import { MatRippleModule } from './_ripple-module-chunk.mjs';
-import { MatPseudoCheckboxModule } from './_pseudo-checkbox-module-chunk.mjs';
 import { MatOption, MatOptgroup } from './_option-chunk.mjs';
 
 class MatOptionModule {
@@ -19,7 +17,7 @@ class MatOptionModule {
     version: "22.4.0-next.0",
     ngImport: i0,
     type: MatOptionModule,
-    imports: [MatRippleModule, MatPseudoCheckboxModule, MatOption, MatOptgroup],
+    imports: [MatOption, MatOptgroup],
     exports: [MatOption, MatOptgroup, BidiModule]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -27,7 +25,7 @@ class MatOptionModule {
     version: "22.4.0-next.0",
     ngImport: i0,
     type: MatOptionModule,
-    imports: [MatRippleModule, MatPseudoCheckboxModule, MatOption, BidiModule]
+    imports: [MatOption, BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -38,7 +36,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [MatRippleModule, MatPseudoCheckboxModule, MatOption, MatOptgroup],
+      imports: [MatOption, MatOptgroup],
       exports: [MatOption, MatOptgroup, BidiModule]
     }]
   }]

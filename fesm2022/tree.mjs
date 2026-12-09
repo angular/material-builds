@@ -1,4 +1,4 @@
-import { CdkNestedTreeNode, CdkTreeNode, CDK_TREE_NODE_OUTLET_NODE, CdkTreeNodeDef, CdkTreeNodePadding, CdkTreeNodeOutlet, CdkTree, CdkTreeNodeToggle, CdkTreeModule } from '@angular/cdk/tree';
+import { CdkNestedTreeNode, CdkTreeNode, CDK_TREE_NODE_OUTLET_NODE, CdkTreeNodeDef, CdkTreeNodePadding, CdkTreeNodeOutlet, CdkTree, CdkTreeNodeToggle } from '@angular/cdk/tree';
 import * as i0 from '@angular/core';
 import { booleanAttribute, numberAttribute, inject, HostAttributeToken, Input, Directive, ViewContainerRef, ViewChild, ChangeDetectionStrategy, ViewEncapsulation, Component, NgModule } from '@angular/core';
 import { DataSource } from '@angular/cdk/collections';
@@ -548,7 +548,7 @@ class MatTreeModule {
     version: "22.4.0-next.0",
     ngImport: i0,
     type: MatTreeModule,
-    imports: [CdkTreeModule, MatNestedTreeNode, MatTreeNodeDef, MatTreeNodePadding, MatTreeNodeToggle, MatTree, MatTreeNode, MatTreeNodeOutlet],
+    imports: [MatNestedTreeNode, MatTreeNodeDef, MatTreeNodePadding, MatTreeNodeToggle, MatTree, MatTreeNode, MatTreeNodeOutlet],
     exports: [BidiModule, MatNestedTreeNode, MatTreeNodeDef, MatTreeNodePadding, MatTreeNodeToggle, MatTree, MatTreeNode, MatTreeNodeOutlet]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -556,7 +556,7 @@ class MatTreeModule {
     version: "22.4.0-next.0",
     ngImport: i0,
     type: MatTreeModule,
-    imports: [CdkTreeModule, BidiModule]
+    imports: [BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -567,7 +567,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [CdkTreeModule, ...MAT_TREE_DIRECTIVES],
+      imports: MAT_TREE_DIRECTIVES,
       exports: [BidiModule, MAT_TREE_DIRECTIVES]
     }]
   }]

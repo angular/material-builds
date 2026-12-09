@@ -2,7 +2,6 @@ import { MatTooltip, TooltipComponent } from './_tooltip-chunk.mjs';
 export { MAT_TOOLTIP_DEFAULT_OPTIONS, MAT_TOOLTIP_SCROLL_STRATEGY, SCROLL_THROTTLE_MS, TOOLTIP_PANEL_CLASS, getMatTooltipInvalidPositionError } from './_tooltip-chunk.mjs';
 import * as i0 from '@angular/core';
 import { NgModule } from '@angular/core';
-import { A11yModule } from '@angular/cdk/a11y';
 import { BidiModule } from '@angular/cdk/bidi';
 import { OverlayModule } from '@angular/cdk/overlay';
 import { CdkScrollableModule } from '@angular/cdk/scrolling';
@@ -10,6 +9,7 @@ import 'rxjs/operators';
 import '@angular/cdk/coercion';
 import '@angular/cdk/keycodes';
 import '@angular/cdk/platform';
+import '@angular/cdk/a11y';
 import '@angular/cdk/portal';
 import '@angular/cdk/layout';
 import 'rxjs';
@@ -29,7 +29,7 @@ class MatTooltipModule {
     version: "22.4.0-next.0",
     ngImport: i0,
     type: MatTooltipModule,
-    imports: [A11yModule, OverlayModule, MatTooltip, TooltipComponent],
+    imports: [OverlayModule, MatTooltip, TooltipComponent],
     exports: [MatTooltip, TooltipComponent, BidiModule, CdkScrollableModule]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -37,7 +37,7 @@ class MatTooltipModule {
     version: "22.4.0-next.0",
     ngImport: i0,
     type: MatTooltipModule,
-    imports: [A11yModule, OverlayModule, BidiModule, CdkScrollableModule]
+    imports: [OverlayModule, BidiModule, CdkScrollableModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -48,7 +48,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [A11yModule, OverlayModule, MatTooltip, TooltipComponent],
+      imports: [OverlayModule, MatTooltip, TooltipComponent],
       exports: [MatTooltip, TooltipComponent, BidiModule, CdkScrollableModule]
     }]
   }]

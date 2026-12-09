@@ -1,21 +1,15 @@
-import * as i2$1 from '@angular/cdk/stepper';
 import { CdkStepLabel, StepState, CdkStepHeader, CdkStep, CdkStepper, CdkStepperNext, CdkStepperPrevious } from '@angular/cdk/stepper';
 export { StepState, StepperOrientation } from '@angular/cdk/stepper';
 import * as i0 from '@angular/core';
 import { TemplateRef, AfterViewInit, OnDestroy, AfterContentInit, QueryList, ElementRef, EventEmitter } from '@angular/core';
-import * as i2 from '@angular/cdk/portal';
-import { TemplatePortal } from '@angular/cdk/portal';
-import { MatIconModule } from './icon.js';
-import { MatRippleModule } from './core.js';
 import { AbstractControl, FormGroupDirective, NgForm } from '@angular/forms';
 import { ThemePalette } from './core.js';
 import { ErrorStateMatcher } from './core.js';
 import { Field } from '@angular/forms/signals';
+import { TemplatePortal } from '@angular/cdk/portal';
 import { FocusOrigin } from '@angular/cdk/a11y';
 import { Subject } from 'rxjs';
-import * as i2$2 from '@angular/cdk/bidi';
-import './_ripple-chunk.js';
-import '@angular/cdk/platform';
+import * as i2 from '@angular/cdk/bidi';
 
 declare class MatStepLabel extends CdkStepLabel {
     static ɵfac: i0.ɵɵFactoryDeclaration<MatStepLabel, never>;
@@ -221,7 +215,7 @@ declare class MatStepperPrevious extends CdkStepperPrevious {
 
 declare class MatStepperModule {
     static ɵfac: i0.ɵɵFactoryDeclaration<MatStepperModule, never>;
-    static ɵmod: i0.ɵɵNgModuleDeclaration<MatStepperModule, never, [typeof i2.PortalModule, typeof i2$1.CdkStepperModule, typeof MatIconModule, typeof MatRippleModule, typeof MatStep, typeof MatStepLabel, typeof MatStepper, typeof MatStepperNext, typeof MatStepperPrevious, typeof MatStepHeader, typeof MatStepperIcon, typeof MatStepContent], [typeof i2$2.BidiModule, typeof MatStep, typeof MatStepLabel, typeof MatStepper, typeof MatStepperNext, typeof MatStepperPrevious, typeof MatStepHeader, typeof MatStepperIcon, typeof MatStepContent]>;
+    static ɵmod: i0.ɵɵNgModuleDeclaration<MatStepperModule, never, [typeof MatStep, typeof MatStepLabel, typeof MatStepper, typeof MatStepperNext, typeof MatStepperPrevious, typeof MatStepHeader, typeof MatStepperIcon, typeof MatStepContent], [typeof i2.BidiModule, typeof MatStep, typeof MatStepLabel, typeof MatStepper, typeof MatStepperNext, typeof MatStepperPrevious, typeof MatStepHeader, typeof MatStepperIcon, typeof MatStepContent]>;
     static ɵinj: i0.ɵɵInjectorDeclaration<MatStepperModule>;
 }
 

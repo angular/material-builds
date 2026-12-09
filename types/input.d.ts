@@ -14,7 +14,6 @@ import * as i3 from '@angular/cdk/text-field';
 import * as i2 from '@angular/cdk/bidi';
 import '@angular/forms/signals';
 import './_palette-chunk.js';
-import '@angular/cdk/observers';
 
 /** Object that can be used to configure the default options for the input. */
 interface MatInputConfig {

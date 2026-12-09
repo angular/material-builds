@@ -25,6 +25,7 @@ import '@angular/common';
 import '@angular/forms/signals';
 import 'rxjs/operators';
 import '@angular/cdk/observers/private';
+import './_button-base-chunk.mjs';
 import './_ripple-loader-chunk.mjs';
 
 const INTERVAL_PATTERN = /^(\d*\.?\d+)\s*(h|hour|hours|m|min|minute|minutes|s|second|seconds)?$/i;

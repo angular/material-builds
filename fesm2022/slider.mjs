@@ -8,7 +8,6 @@ import { _animationsDisabled } from './_animation-chunk.mjs';
 import { _StructuralStylesLoader } from './_structural-styles-chunk.mjs';
 import { NG_VALUE_ACCESSOR } from '@angular/forms';
 import { Subject } from 'rxjs';
-import { MatRippleModule } from './_ripple-module-chunk.mjs';
 import '@angular/cdk/a11y';
 import '@angular/cdk/coercion';
 import '@angular/cdk/layout';
@@ -1686,7 +1685,7 @@ class MatSliderModule {
     version: "22.4.0-next.0",
     ngImport: i0,
     type: MatSliderModule,
-    imports: [MatRippleModule, MatSlider, MatSliderThumb, MatSliderRangeThumb, MatSliderVisualThumb],
+    imports: [MatSlider, MatSliderThumb, MatSliderRangeThumb, MatSliderVisualThumb],
     exports: [MatSlider, MatSliderThumb, MatSliderRangeThumb, BidiModule]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -1694,7 +1693,7 @@ class MatSliderModule {
     version: "22.4.0-next.0",
     ngImport: i0,
     type: MatSliderModule,
-    imports: [MatRippleModule, BidiModule]
+    imports: [BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -1705,7 +1704,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [MatRippleModule, MatSlider, MatSliderThumb, MatSliderRangeThumb, MatSliderVisualThumb],
+      imports: [MatSlider, MatSliderThumb, MatSliderRangeThumb, MatSliderVisualThumb],
       exports: [MatSlider, MatSliderThumb, MatSliderRangeThumb, BidiModule]
     }]
   }]
