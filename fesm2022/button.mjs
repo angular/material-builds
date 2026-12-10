@@ -37,7 +37,7 @@ class MatFabButton extends MatButtonBase {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatFabButton,
     deps: [],
@@ -45,7 +45,7 @@ class MatFabButton extends MatButtonBase {
   });
   static ɵcmp = i0.ɵɵngDeclareComponent({
     minVersion: "17.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     type: MatFabButton,
     isStandalone: true,
     selector: "button[mat-fab], a[mat-fab], button[matFab], a[matFab]",
@@ -69,7 +69,7 @@ class MatFabButton extends MatButtonBase {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatFabButton,
   decorators: [{
@@ -109,7 +109,7 @@ class MatMiniFabButton extends MatButtonBase {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatMiniFabButton,
     deps: [],
@@ -117,7 +117,7 @@ class MatMiniFabButton extends MatButtonBase {
   });
   static ɵcmp = i0.ɵɵngDeclareComponent({
     minVersion: "17.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     type: MatMiniFabButton,
     isStandalone: true,
     selector: "button[mat-mini-fab], a[mat-mini-fab], button[matMiniFab], a[matMiniFab]",
@@ -134,7 +134,7 @@ class MatMiniFabButton extends MatButtonBase {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatMiniFabButton,
   decorators: [{
@@ -158,7 +158,7 @@ const MatMiniFabAnchor = MatMiniFabButton;
 class MatButtonModule {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatButtonModule,
     deps: [],
@@ -166,7 +166,7 @@ class MatButtonModule {
   });
   static ɵmod = i0.ɵɵngDeclareNgModule({
     minVersion: "14.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatButtonModule,
     imports: [MatButton, MatMiniFabButton, MatIconButton, MatFabButton],
@@ -174,7 +174,7 @@ class MatButtonModule {
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatButtonModule,
     imports: [BidiModule]
@@ -182,7 +182,7 @@ class MatButtonModule {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatButtonModule,
   decorators: [{

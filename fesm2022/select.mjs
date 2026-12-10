@@ -32,7 +32,7 @@ import './_structural-styles-chunk.mjs';
 class MatSelectModule {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatSelectModule,
     deps: [],
@@ -40,7 +40,7 @@ class MatSelectModule {
   });
   static ɵmod = i0.ɵɵngDeclareNgModule({
     minVersion: "14.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatSelectModule,
     imports: [OverlayModule, MatOptionModule, MatSelect, MatSelectTrigger],
@@ -48,7 +48,7 @@ class MatSelectModule {
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatSelectModule,
     imports: [OverlayModule, MatOptionModule, BidiModule, CdkScrollableModule, MatFormFieldModule, MatOptionModule]
@@ -56,7 +56,7 @@ class MatSelectModule {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatSelectModule,
   decorators: [{

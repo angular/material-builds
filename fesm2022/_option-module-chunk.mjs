@@ -6,7 +6,7 @@ import { MatOption, MatOptgroup } from './_option-chunk.mjs';
 class MatOptionModule {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatOptionModule,
     deps: [],
@@ -14,7 +14,7 @@ class MatOptionModule {
   });
   static ɵmod = i0.ɵɵngDeclareNgModule({
     minVersion: "14.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatOptionModule,
     imports: [MatOption, MatOptgroup],
@@ -22,7 +22,7 @@ class MatOptionModule {
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatOptionModule,
     imports: [MatOption, BidiModule]
@@ -30,7 +30,7 @@ class MatOptionModule {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatOptionModule,
   decorators: [{

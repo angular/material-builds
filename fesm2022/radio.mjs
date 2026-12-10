@@ -170,7 +170,7 @@ class MatRadioGroup {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatRadioGroup,
     deps: [],
@@ -178,7 +178,7 @@ class MatRadioGroup {
   });
   static ɵdir = i0.ɵɵngDeclareDirective({
     minVersion: "16.1.0",
-    version: "22.3.2",
+    version: "22.3.3",
     type: MatRadioGroup,
     isStandalone: true,
     selector: "mat-radio-group",
@@ -216,7 +216,7 @@ class MatRadioGroup {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatRadioGroup,
   decorators: [{
@@ -500,7 +500,7 @@ class MatRadioButton {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatRadioButton,
     deps: [],
@@ -508,7 +508,7 @@ class MatRadioButton {
   });
   static ɵcmp = i0.ɵɵngDeclareComponent({
     minVersion: "16.1.0",
-    version: "22.3.2",
+    version: "22.3.3",
     type: MatRadioButton,
     isStandalone: true,
     selector: "mat-radio-button",
@@ -585,7 +585,7 @@ class MatRadioButton {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatRadioButton,
   decorators: [{
@@ -700,7 +700,7 @@ i0.ɵɵngDeclareClassMetadata({
 class MatRadioModule {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatRadioModule,
     deps: [],
@@ -708,7 +708,7 @@ class MatRadioModule {
   });
   static ɵmod = i0.ɵɵngDeclareNgModule({
     minVersion: "14.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatRadioModule,
     imports: [MatRadioGroup, MatRadioButton],
@@ -716,7 +716,7 @@ class MatRadioModule {
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatRadioModule,
     imports: [MatRadioButton, BidiModule]
@@ -724,7 +724,7 @@ class MatRadioModule {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatRadioModule,
   decorators: [{

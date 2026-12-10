@@ -23,7 +23,7 @@ import '@angular/cdk/platform';
 import '@angular/cdk/coercion';
 import 'rxjs/operators';
 
-const VERSION = new Version('22.3.2+sha-348fa6e');
+const VERSION = new Version('22.3.2+sha-0f5f6e8');
 
 const ISO_8601_REGEX = /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|(?:(?:\+|-)\d{2}:\d{2}))?)?$/;
 const TIME_REGEX = /^(\d?\d)[:.](\d?\d)(?:[:.](\d?\d))?\s*(AM|PM)?$/i;
@@ -255,7 +255,7 @@ class NativeDateAdapter extends DateAdapter {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: NativeDateAdapter,
     deps: [],
@@ -263,7 +263,7 @@ class NativeDateAdapter extends DateAdapter {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: NativeDateAdapter,
     autoProvided: false
@@ -271,7 +271,7 @@ class NativeDateAdapter extends DateAdapter {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: NativeDateAdapter,
   decorators: [{
@@ -324,7 +324,7 @@ const MAT_NATIVE_DATE_FORMATS = {
 class NativeDateModule {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: NativeDateModule,
     deps: [],
@@ -332,13 +332,13 @@ class NativeDateModule {
   });
   static ɵmod = i0.ɵɵngDeclareNgModule({
     minVersion: "14.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: NativeDateModule
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: NativeDateModule,
     providers: [{
@@ -349,7 +349,7 @@ class NativeDateModule {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: NativeDateModule,
   decorators: [{
@@ -365,7 +365,7 @@ i0.ɵɵngDeclareClassMetadata({
 class MatNativeDateModule {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatNativeDateModule,
     deps: [],
@@ -373,13 +373,13 @@ class MatNativeDateModule {
   });
   static ɵmod = i0.ɵɵngDeclareNgModule({
     minVersion: "14.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatNativeDateModule
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatNativeDateModule,
     providers: [provideNativeDateAdapter()]
@@ -387,7 +387,7 @@ class MatNativeDateModule {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatNativeDateModule,
   decorators: [{
@@ -410,7 +410,7 @@ function provideNativeDateAdapter(formats = MAT_NATIVE_DATE_FORMATS) {
 class MatRippleModule {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatRippleModule,
     deps: [],
@@ -418,7 +418,7 @@ class MatRippleModule {
   });
   static ɵmod = i0.ɵɵngDeclareNgModule({
     minVersion: "14.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatRippleModule,
     imports: [MatRipple],
@@ -426,7 +426,7 @@ class MatRippleModule {
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatRippleModule,
     imports: [BidiModule]
@@ -434,7 +434,7 @@ class MatRippleModule {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatRippleModule,
   decorators: [{
@@ -449,7 +449,7 @@ i0.ɵɵngDeclareClassMetadata({
 class MatPseudoCheckboxModule {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatPseudoCheckboxModule,
     deps: [],
@@ -457,7 +457,7 @@ class MatPseudoCheckboxModule {
   });
   static ɵmod = i0.ɵɵngDeclareNgModule({
     minVersion: "14.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatPseudoCheckboxModule,
     imports: [MatPseudoCheckbox],
@@ -465,7 +465,7 @@ class MatPseudoCheckboxModule {
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatPseudoCheckboxModule,
     imports: [BidiModule]
@@ -473,7 +473,7 @@ class MatPseudoCheckboxModule {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatPseudoCheckboxModule,
   decorators: [{

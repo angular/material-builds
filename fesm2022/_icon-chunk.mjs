@@ -231,7 +231,7 @@ class MatIcon {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatIcon,
     deps: [],
@@ -239,7 +239,7 @@ class MatIcon {
   });
   static ɵcmp = i0.ɵɵngDeclareComponent({
     minVersion: "16.1.0",
-    version: "22.3.2",
+    version: "22.3.3",
     type: MatIcon,
     isStandalone: true,
     selector: "mat-icon",
@@ -275,7 +275,7 @@ class MatIcon {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatIcon,
   decorators: [{

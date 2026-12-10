@@ -11,7 +11,7 @@ class MatIconButton extends MatButtonBase {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     ngImport: i0,
     type: MatIconButton,
     deps: [],
@@ -19,7 +19,7 @@ class MatIconButton extends MatButtonBase {
   });
   static ɵcmp = i0.ɵɵngDeclareComponent({
     minVersion: "17.0.0",
-    version: "22.3.2",
+    version: "22.3.3",
     type: MatIconButton,
     isStandalone: true,
     selector: "button[mat-icon-button], a[mat-icon-button], button[matIconButton], a[matIconButton]",
@@ -36,7 +36,7 @@ class MatIconButton extends MatButtonBase {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.3.2",
+  version: "22.3.3",
   ngImport: i0,
   type: MatIconButton,
   decorators: [{
