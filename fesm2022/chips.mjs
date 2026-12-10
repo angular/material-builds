@@ -15,7 +15,6 @@ import { FORM_FIELD } from '@angular/forms/signals';
 import { ErrorStateMatcher } from './_error-options-chunk.mjs';
 import { _ErrorStateTracker } from './_error-state-chunk.mjs';
 import { MatFormFieldControl, MAT_FORM_FIELD } from './_form-field-chunk.mjs';
-import { MatRippleModule } from './_ripple-module-chunk.mjs';
 import '@angular/cdk/platform';
 import '@angular/cdk/coercion';
 import '@angular/cdk/layout';
@@ -2699,7 +2698,7 @@ class MatChipsModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatChipsModule,
-    imports: [MatRippleModule, MatChipAction, MatChip, MatChipAvatar, MatChipEdit, MatChipEditInput, MatChipGrid, MatChipInput, MatChipLeadingIcon, MatChipListbox, MatChipOption, MatChipRemove, MatChipRow, MatChipSet, MatChipTrailingIcon],
+    imports: [MatChipAction, MatChip, MatChipAvatar, MatChipEdit, MatChipEditInput, MatChipGrid, MatChipInput, MatChipLeadingIcon, MatChipListbox, MatChipOption, MatChipRemove, MatChipRow, MatChipSet, MatChipTrailingIcon],
     exports: [BidiModule, MatChip, MatChipAvatar, MatChipEdit, MatChipEditInput, MatChipGrid, MatChipInput, MatChipLeadingIcon, MatChipListbox, MatChipOption, MatChipRemove, MatChipRow, MatChipSet, MatChipTrailingIcon]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -2713,7 +2712,7 @@ class MatChipsModule {
         separatorKeyCodes: [ENTER]
       }
     }],
-    imports: [MatRippleModule, BidiModule]
+    imports: [BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -2724,7 +2723,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [MatRippleModule, MatChipAction, CHIP_DECLARATIONS],
+      imports: [MatChipAction, CHIP_DECLARATIONS],
       exports: [BidiModule, CHIP_DECLARATIONS],
       providers: [ErrorStateMatcher, {
         provide: MAT_CHIPS_DEFAULT_OPTIONS,

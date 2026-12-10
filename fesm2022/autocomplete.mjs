@@ -24,8 +24,6 @@ import './_structural-styles-chunk.mjs';
 import '@angular/common';
 import '@angular/forms/signals';
 import '@angular/cdk/observers/private';
-import './_ripple-module-chunk.mjs';
-import './_pseudo-checkbox-module-chunk.mjs';
 
 class MatAutocompleteSelectedEvent {
   source;

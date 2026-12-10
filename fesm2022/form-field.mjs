@@ -1,7 +1,6 @@
 import { MatFormField, MatLabel, MatHint, MatError, MatPrefix, MatSuffix } from './_form-field-chunk.mjs';
 export { MAT_ERROR, MAT_FORM_FIELD, MAT_FORM_FIELD_DEFAULT_OPTIONS, MAT_PREFIX, MAT_SUFFIX, MatFormFieldControl, getMatFormFieldDuplicatedHintError, getMatFormFieldMissingControlError, getMatFormFieldPlaceholderConflictError } from './_form-field-chunk.mjs';
 import { BidiModule } from '@angular/cdk/bidi';
-import { ObserversModule } from '@angular/cdk/observers';
 import * as i0 from '@angular/core';
 import { NgModule } from '@angular/core';
 import '@angular/cdk/a11y';
@@ -29,7 +28,7 @@ class MatFormFieldModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatFormFieldModule,
-    imports: [ObserversModule, MatFormField, MatLabel, MatError, MatHint, MatPrefix, MatSuffix],
+    imports: [MatFormField, MatLabel, MatError, MatHint, MatPrefix, MatSuffix],
     exports: [MatFormField, MatLabel, MatHint, MatError, MatPrefix, MatSuffix, BidiModule]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -37,7 +36,7 @@ class MatFormFieldModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatFormFieldModule,
-    imports: [ObserversModule, MatFormField, BidiModule]
+    imports: [MatFormField, BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -48,7 +47,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [ObserversModule, MatFormField, MatLabel, MatError, MatHint, MatPrefix, MatSuffix],
+      imports: [MatFormField, MatLabel, MatError, MatHint, MatPrefix, MatSuffix],
       exports: [MatFormField, MatLabel, MatHint, MatError, MatPrefix, MatSuffix, BidiModule]
     }]
   }]

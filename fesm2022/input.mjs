@@ -19,7 +19,6 @@ import 'rxjs/operators';
 import '@angular/cdk/observers/private';
 import './_animation-chunk.mjs';
 import '@angular/cdk/layout';
-import '@angular/cdk/observers';
 
 function getMatInputUnsupportedTypeError(type) {
   return Error(`Input type "${type}" isn't supported by matInput.`);

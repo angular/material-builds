@@ -9,7 +9,6 @@ import { _animationsDisabled } from './_animation-chunk.mjs';
 import { _StructuralStylesLoader } from './_structural-styles-chunk.mjs';
 import { MatRipple } from './_ripple-chunk.mjs';
 import { BidiModule } from '@angular/cdk/bidi';
-import { MatRippleModule } from './_ripple-module-chunk.mjs';
 import '@angular/cdk/layout';
 import '@angular/cdk/platform';
 import '@angular/cdk/coercion';
@@ -712,7 +711,7 @@ class MatRadioModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatRadioModule,
-    imports: [MatRippleModule, MatRadioGroup, MatRadioButton],
+    imports: [MatRadioGroup, MatRadioButton],
     exports: [BidiModule, MatRadioGroup, MatRadioButton]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -720,7 +719,7 @@ class MatRadioModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatRadioModule,
-    imports: [MatRippleModule, MatRadioButton, BidiModule]
+    imports: [MatRadioButton, BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -731,7 +730,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [MatRippleModule, MatRadioGroup, MatRadioButton],
+      imports: [MatRadioGroup, MatRadioButton],
       exports: [BidiModule, MatRadioGroup, MatRadioButton]
     }]
   }]

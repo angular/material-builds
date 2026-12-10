@@ -1,11 +1,11 @@
 import * as i0 from '@angular/core';
-import { AfterContentInit, OnChanges, OnDestroy, OnInit, DoCheck, ChangeDetectorRef, ElementRef, QueryList, EventEmitter, SimpleChanges, InjectionToken } from '@angular/core';
-import * as i2 from '@angular/cdk/overlay';
-import { FlexibleOverlayPopoverLocation, ConnectedPosition, CdkOverlayOrigin, ScrollStrategy, CdkConnectedOverlay } from '@angular/cdk/overlay';
+import { InjectionToken, AfterContentInit, OnChanges, OnDestroy, OnInit, DoCheck, ChangeDetectorRef, ElementRef, QueryList, EventEmitter, SimpleChanges } from '@angular/core';
+import * as i1 from '@angular/cdk/overlay';
+import { ScrollStrategy, FlexibleOverlayPopoverLocation, ConnectedPosition, CdkOverlayOrigin, CdkConnectedOverlay } from '@angular/cdk/overlay';
 import { MatOptionModule } from './core.js';
 import { ActiveDescendantKeyManager } from '@angular/cdk/a11y';
 import { SelectionModel } from '@angular/cdk/collections';
-import * as i1 from '@angular/cdk/scrolling';
+import * as i1$1 from '@angular/cdk/scrolling';
 import { ViewportRuler } from '@angular/cdk/scrolling';
 import { ControlValueAccessor, NgControl } from '@angular/forms';
 import { Subject, Observable } from 'rxjs';
@@ -15,17 +15,12 @@ import { MatOptionSelectionChange } from './core.js';
 import { MatFormField } from './_form-field-chunk.js';
 export { MatError, MatHint, MatPrefix, MatSuffix } from './_form-field-chunk.js';
 import { MatFormFieldControl } from './form-field.js';
-import * as i2$1 from '@angular/cdk/bidi';
+import * as i2 from '@angular/cdk/bidi';
 import { MatFormFieldModule } from './form-field.js';
 export { MatLabel } from './_form-field-module-chunk.js';
-import './_ripple-module-chunk.js';
-import './_ripple-chunk.js';
-import '@angular/cdk/platform';
-import './_pseudo-checkbox-module-chunk.js';
 import '@angular/forms/signals';
 import '@angular/cdk/coercion';
 import './_palette-chunk.js';
-import '@angular/cdk/observers';
 
 /** Injection token that determines the scroll handling while a select is open. */
 declare const MAT_SELECT_SCROLL_STRATEGY: InjectionToken<() => ScrollStrategy>;
@@ -414,7 +409,7 @@ declare class MatSelectTrigger {
 
 declare class MatSelectModule {
     static ɵfac: i0.ɵɵFactoryDeclaration<MatSelectModule, never>;
-    static ɵmod: i0.ɵɵNgModuleDeclaration<MatSelectModule, never, [typeof i2.OverlayModule, typeof MatOptionModule, typeof MatSelect, typeof MatSelectTrigger], [typeof i2$1.BidiModule, typeof i1.CdkScrollableModule, typeof MatFormFieldModule, typeof MatSelect, typeof MatSelectTrigger, typeof MatOptionModule]>;
+    static ɵmod: i0.ɵɵNgModuleDeclaration<MatSelectModule, never, [typeof i1.OverlayModule, typeof MatOptionModule, typeof MatSelect, typeof MatSelectTrigger], [typeof i2.BidiModule, typeof i1$1.CdkScrollableModule, typeof MatFormFieldModule, typeof MatSelect, typeof MatSelectTrigger, typeof MatOptionModule]>;
     static ɵinj: i0.ɵɵInjectorDeclaration<MatSelectModule>;
 }
 

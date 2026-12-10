@@ -2,15 +2,15 @@ import { DateAdapter, MAT_DATE_LOCALE, MAT_DATE_FORMATS } from './_date-formats-
 export { ErrorStateMatcher, ShowOnDirtyErrorStateMatcher } from './_error-options-chunk.mjs';
 export { MATERIAL_ANIMATIONS, _animationsDisabled, _getAnimationsState } from './_animation-chunk.mjs';
 export { MAT_OPTGROUP, MAT_OPTION_PARENT_COMPONENT, MatOptgroup, MatOption, MatOptionSelectionChange, _countGroupLabelsBeforeOption, _getOptionScrollPosition } from './_option-chunk.mjs';
-export { MAT_RIPPLE_GLOBAL_OPTIONS, MatRipple, RippleRef, RippleRenderer, RippleState, defaultRippleAnimationConfig } from './_ripple-chunk.mjs';
+import { MatRipple } from './_ripple-chunk.mjs';
+export { MAT_RIPPLE_GLOBAL_OPTIONS, RippleRef, RippleRenderer, RippleState, defaultRippleAnimationConfig } from './_ripple-chunk.mjs';
 export { MatLine, MatLineModule, setLines } from './_line-chunk.mjs';
 import * as i0 from '@angular/core';
 import { Version, inject, Service, NgModule } from '@angular/core';
 export { MatOptionModule } from './_option-module-chunk.mjs';
-export { MatPseudoCheckbox } from './_pseudo-checkbox-chunk.mjs';
-export { MatPseudoCheckboxModule } from './_pseudo-checkbox-module-chunk.mjs';
+import { MatPseudoCheckbox } from './_pseudo-checkbox-chunk.mjs';
+import { BidiModule } from '@angular/cdk/bidi';
 export { MatRippleLoader } from './_ripple-loader-chunk.mjs';
-export { MatRippleModule } from './_ripple-module-chunk.mjs';
 export { _ErrorStateTracker } from './_error-state-chunk.mjs';
 export { _MatInternalFormField } from './_internal-form-field-chunk.mjs';
 export { _StructuralStylesLoader } from './_structural-styles-chunk.mjs';
@@ -21,10 +21,9 @@ import '@angular/cdk/keycodes';
 import '@angular/cdk/private';
 import '@angular/cdk/platform';
 import '@angular/cdk/coercion';
-import '@angular/cdk/bidi';
 import 'rxjs/operators';
 
-const VERSION = new Version('22.3.2+sha-1ebdce0');
+const VERSION = new Version('22.3.2+sha-348fa6e');
 
 const ISO_8601_REGEX = /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|(?:(?:\+|-)\d{2}:\d{2}))?)?$/;
 const TIME_REGEX = /^(\d?\d)[:.](\d?\d)(?:[:.](\d?\d))?\s*(AM|PM)?$/i;
@@ -408,5 +407,83 @@ function provideNativeDateAdapter(formats = MAT_NATIVE_DATE_FORMATS) {
   }];
 }
 
-export { DateAdapter, MAT_DATE_FORMATS, MAT_DATE_LOCALE, MAT_NATIVE_DATE_FORMATS, MatNativeDateModule, NativeDateAdapter, NativeDateModule, VERSION, provideNativeDateAdapter };
+class MatRippleModule {
+  static ɵfac = i0.ɵɵngDeclareFactory({
+    minVersion: "12.0.0",
+    version: "22.3.2",
+    ngImport: i0,
+    type: MatRippleModule,
+    deps: [],
+    target: i0.ɵɵFactoryTarget.NgModule
+  });
+  static ɵmod = i0.ɵɵngDeclareNgModule({
+    minVersion: "14.0.0",
+    version: "22.3.2",
+    ngImport: i0,
+    type: MatRippleModule,
+    imports: [MatRipple],
+    exports: [MatRipple, BidiModule]
+  });
+  static ɵinj = i0.ɵɵngDeclareInjector({
+    minVersion: "12.0.0",
+    version: "22.3.2",
+    ngImport: i0,
+    type: MatRippleModule,
+    imports: [BidiModule]
+  });
+}
+i0.ɵɵngDeclareClassMetadata({
+  minVersion: "12.0.0",
+  version: "22.3.2",
+  ngImport: i0,
+  type: MatRippleModule,
+  decorators: [{
+    type: NgModule,
+    args: [{
+      imports: [MatRipple],
+      exports: [MatRipple, BidiModule]
+    }]
+  }]
+});
+
+class MatPseudoCheckboxModule {
+  static ɵfac = i0.ɵɵngDeclareFactory({
+    minVersion: "12.0.0",
+    version: "22.3.2",
+    ngImport: i0,
+    type: MatPseudoCheckboxModule,
+    deps: [],
+    target: i0.ɵɵFactoryTarget.NgModule
+  });
+  static ɵmod = i0.ɵɵngDeclareNgModule({
+    minVersion: "14.0.0",
+    version: "22.3.2",
+    ngImport: i0,
+    type: MatPseudoCheckboxModule,
+    imports: [MatPseudoCheckbox],
+    exports: [MatPseudoCheckbox, BidiModule]
+  });
+  static ɵinj = i0.ɵɵngDeclareInjector({
+    minVersion: "12.0.0",
+    version: "22.3.2",
+    ngImport: i0,
+    type: MatPseudoCheckboxModule,
+    imports: [BidiModule]
+  });
+}
+i0.ɵɵngDeclareClassMetadata({
+  minVersion: "12.0.0",
+  version: "22.3.2",
+  ngImport: i0,
+  type: MatPseudoCheckboxModule,
+  decorators: [{
+    type: NgModule,
+    args: [{
+      imports: [MatPseudoCheckbox],
+      exports: [MatPseudoCheckbox, BidiModule]
+    }]
+  }]
+});
+
+export { DateAdapter, MAT_DATE_FORMATS, MAT_DATE_LOCALE, MAT_NATIVE_DATE_FORMATS, MatNativeDateModule, MatPseudoCheckbox, MatPseudoCheckboxModule, MatRipple, MatRippleModule, NativeDateAdapter, NativeDateModule, VERSION, provideNativeDateAdapter };
 //# sourceMappingURL=core.mjs.map

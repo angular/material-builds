@@ -1,20 +1,19 @@
-import { CdkStepLabel, CdkStepHeader, CdkStep, CdkStepper, CdkStepperNext, CdkStepperPrevious, CdkStepperModule } from '@angular/cdk/stepper';
+import { CdkStepLabel, CdkStepHeader, CdkStep, CdkStepper, CdkStepperNext, CdkStepperPrevious } from '@angular/cdk/stepper';
 import * as i0 from '@angular/core';
 import { Directive, Service, inject, ChangeDetectorRef, Input, ViewEncapsulation, Component, TemplateRef, ViewContainerRef, NgZone, Renderer2, signal, QueryList, EventEmitter, input, ElementRef, ContentChild, Output, ContentChildren, ViewChildren, NgModule } from '@angular/core';
 import { NgTemplateOutlet } from '@angular/common';
 import { Platform } from '@angular/cdk/platform';
-import { TemplatePortal, CdkPortalOutlet, PortalModule } from '@angular/cdk/portal';
+import { TemplatePortal, CdkPortalOutlet } from '@angular/cdk/portal';
 import { Subject, Subscription } from 'rxjs';
 import { switchMap, map, startWith, takeUntil } from 'rxjs/operators';
 import { FocusMonitor } from '@angular/cdk/a11y';
 import { _CdkPrivateStyleLoader, _VisuallyHiddenLoader } from '@angular/cdk/private';
-import { MatIcon, MatIconModule } from './icon.mjs';
+import { MatIcon } from './_icon-chunk.mjs';
 import { _StructuralStylesLoader } from './_structural-styles-chunk.mjs';
 import { MatRipple } from './_ripple-chunk.mjs';
 import { ErrorStateMatcher } from './_error-options-chunk.mjs';
 import { _animationsDisabled } from './_animation-chunk.mjs';
 import { BidiModule } from '@angular/cdk/bidi';
-import { MatRippleModule } from './_ripple-module-chunk.mjs';
 import './_icon-registry-chunk.mjs';
 import '@angular/common/http';
 import '@angular/platform-browser';
@@ -878,7 +877,7 @@ class MatStepperModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatStepperModule,
-    imports: [PortalModule, CdkStepperModule, MatIconModule, MatRippleModule, MatStep, MatStepLabel, MatStepper, MatStepperNext, MatStepperPrevious, MatStepHeader, MatStepperIcon, MatStepContent],
+    imports: [MatStep, MatStepLabel, MatStepper, MatStepperNext, MatStepperPrevious, MatStepHeader, MatStepperIcon, MatStepContent],
     exports: [BidiModule, MatStep, MatStepLabel, MatStepper, MatStepperNext, MatStepperPrevious, MatStepHeader, MatStepperIcon, MatStepContent]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -887,7 +886,7 @@ class MatStepperModule {
     ngImport: i0,
     type: MatStepperModule,
     providers: [ErrorStateMatcher],
-    imports: [PortalModule, CdkStepperModule, MatIconModule, MatRippleModule, MatStepper, MatStepHeader, BidiModule]
+    imports: [MatStepper, MatStepHeader, BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -898,7 +897,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [PortalModule, CdkStepperModule, MatIconModule, MatRippleModule, MatStep, MatStepLabel, MatStepper, MatStepperNext, MatStepperPrevious, MatStepHeader, MatStepperIcon, MatStepContent],
+      imports: [MatStep, MatStepLabel, MatStepper, MatStepperNext, MatStepperPrevious, MatStepHeader, MatStepperIcon, MatStepContent],
       exports: [BidiModule, MatStep, MatStepLabel, MatStepper, MatStepperNext, MatStepperPrevious, MatStepHeader, MatStepperIcon, MatStepContent],
       providers: [ErrorStateMatcher]
     }]

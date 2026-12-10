@@ -3,7 +3,7 @@ import * as i0 from '@angular/core';
 import { EventEmitter, ChangeDetectionStrategy, ViewEncapsulation, Component, InjectionToken, inject, Injector, Service, ElementRef, Input, Directive, NgModule } from '@angular/core';
 import { CdkDialogContainer, Dialog, DialogConfig, DialogRef, DialogModule } from '@angular/cdk/dialog';
 import { coerceNumberProperty } from '@angular/cdk/coercion';
-import { CdkPortalOutlet, PortalModule } from '@angular/cdk/portal';
+import { CdkPortalOutlet } from '@angular/cdk/portal';
 import { _animationsDisabled } from './_animation-chunk.mjs';
 import { ReplaySubject, merge, Subject, defer } from 'rxjs';
 import { filter, take, startWith } from 'rxjs/operators';
@@ -844,7 +844,7 @@ class MatDialogModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatDialogModule,
-    imports: [DialogModule, OverlayModule, PortalModule, MatDialogContainer, MatDialogClose, MatDialogTitle, MatDialogActions, MatDialogContent],
+    imports: [DialogModule, OverlayModule, MatDialogContainer, MatDialogClose, MatDialogTitle, MatDialogActions, MatDialogContent],
     exports: [BidiModule, MatDialogContainer, MatDialogClose, MatDialogTitle, MatDialogActions, MatDialogContent]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -853,7 +853,7 @@ class MatDialogModule {
     ngImport: i0,
     type: MatDialogModule,
     providers: [MatDialog],
-    imports: [DialogModule, OverlayModule, PortalModule, BidiModule]
+    imports: [DialogModule, OverlayModule, BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -864,7 +864,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [DialogModule, OverlayModule, PortalModule, ...DIRECTIVES],
+      imports: [DialogModule, OverlayModule, ...DIRECTIVES],
       exports: [BidiModule, ...DIRECTIVES],
       providers: [MatDialog]
     }]

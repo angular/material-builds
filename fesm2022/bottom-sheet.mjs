@@ -3,7 +3,7 @@ import { EventEmitter, inject, ViewEncapsulation, ChangeDetectionStrategy, Compo
 import { CdkDialogContainer, Dialog, DialogModule } from '@angular/cdk/dialog';
 import { createGlobalPositionStrategy, createBlockScrollStrategy } from '@angular/cdk/overlay';
 import { BreakpointObserver, Breakpoints } from '@angular/cdk/layout';
-import { CdkPortalOutlet, PortalModule } from '@angular/cdk/portal';
+import { CdkPortalOutlet } from '@angular/cdk/portal';
 import { _animationsDisabled } from './_animation-chunk.mjs';
 import { ESCAPE, hasModifierKey } from '@angular/cdk/keycodes';
 import { Subject, merge } from 'rxjs';
@@ -356,7 +356,7 @@ class MatBottomSheetModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatBottomSheetModule,
-    imports: [DialogModule, PortalModule, MatBottomSheetContainer],
+    imports: [DialogModule, MatBottomSheetContainer],
     exports: [MatBottomSheetContainer, BidiModule]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -365,7 +365,7 @@ class MatBottomSheetModule {
     ngImport: i0,
     type: MatBottomSheetModule,
     providers: [MatBottomSheet],
-    imports: [DialogModule, PortalModule, BidiModule]
+    imports: [DialogModule, BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -376,7 +376,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [DialogModule, PortalModule, MatBottomSheetContainer],
+      imports: [DialogModule, MatBottomSheetContainer],
       exports: [MatBottomSheetContainer, BidiModule],
       providers: [MatBottomSheet]
     }]

@@ -13,7 +13,6 @@ import { Directionality, BidiModule } from '@angular/cdk/bidi';
 import { createRepositionScrollStrategy, createOverlayRef, OverlayConfig, createFlexibleConnectedPositionStrategy, ViewportRuler, ScrollDispatcher, OverlayModule } from '@angular/cdk/overlay';
 import { _getEventTarget, _getShadowRoot } from '@angular/cdk/platform';
 import { CdkScrollableModule } from '@angular/cdk/scrolling';
-import { MatRippleModule } from './_ripple-module-chunk.mjs';
 import '@angular/cdk/coercion';
 import '@angular/cdk/layout';
 
@@ -1414,7 +1413,7 @@ class MatMenuModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatMenuModule,
-    imports: [MatRippleModule, OverlayModule, MatMenu, MatMenuItem, MatMenuContent, MatMenuTrigger, MatContextMenuTrigger],
+    imports: [OverlayModule, MatMenu, MatMenuItem, MatMenuContent, MatMenuTrigger, MatContextMenuTrigger],
     exports: [BidiModule, CdkScrollableModule, MatMenu, MatMenuItem, MatMenuContent, MatMenuTrigger, MatContextMenuTrigger]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -1422,7 +1421,7 @@ class MatMenuModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatMenuModule,
-    imports: [MatRippleModule, OverlayModule, BidiModule, CdkScrollableModule]
+    imports: [OverlayModule, BidiModule, CdkScrollableModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -1433,7 +1432,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [MatRippleModule, OverlayModule, MatMenu, MatMenuItem, MatMenuContent, MatMenuTrigger, MatContextMenuTrigger],
+      imports: [OverlayModule, MatMenu, MatMenuItem, MatMenuContent, MatMenuTrigger, MatContextMenuTrigger],
       exports: [BidiModule, CdkScrollableModule, MatMenu, MatMenuItem, MatMenuContent, MatMenuTrigger, MatContextMenuTrigger]
     }]
   }]

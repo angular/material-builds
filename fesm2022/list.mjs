@@ -7,7 +7,7 @@ import { Subscription, merge, Subject } from 'rxjs';
 import { MAT_RIPPLE_GLOBAL_OPTIONS, RippleRenderer } from './_ripple-chunk.mjs';
 import { _animationsDisabled } from './_animation-chunk.mjs';
 import { _StructuralStylesLoader } from './_structural-styles-chunk.mjs';
-import { CdkObserveContent, ObserversModule } from '@angular/cdk/observers';
+import { CdkObserveContent } from '@angular/cdk/observers';
 import { FocusKeyManager } from '@angular/cdk/a11y';
 import { SelectionModel } from '@angular/cdk/collections';
 import { DOWN_ARROW, UP_ARROW, ENTER, SPACE, A, hasModifierKey } from '@angular/cdk/keycodes';
@@ -17,10 +17,7 @@ import { NgTemplateOutlet } from '@angular/common';
 import { MatDividerModule } from './divider.mjs';
 export { MatDivider } from './divider.mjs';
 import { BidiModule } from '@angular/cdk/bidi';
-import { MatPseudoCheckboxModule } from './_pseudo-checkbox-module-chunk.mjs';
-import { MatRippleModule } from './_ripple-module-chunk.mjs';
 import '@angular/cdk/layout';
-import './_pseudo-checkbox-chunk.mjs';
 
 const LIST_OPTION = new InjectionToken('ListOption');
 
@@ -1561,7 +1558,7 @@ class MatListModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatListModule,
-    imports: [ObserversModule, MatRippleModule, MatPseudoCheckboxModule, MatList, MatActionList, MatNavList, MatSelectionList, MatListItem, MatListOption, MatListSubheaderCssMatStyler, MatListItemAvatar, MatListItemIcon, MatListItemLine, MatListItemTitle, MatListItemMeta],
+    imports: [MatList, MatActionList, MatNavList, MatSelectionList, MatListItem, MatListOption, MatListSubheaderCssMatStyler, MatListItemAvatar, MatListItemIcon, MatListItemLine, MatListItemTitle, MatListItemMeta],
     exports: [BidiModule, MatList, MatActionList, MatNavList, MatSelectionList, MatListItem, MatListOption, MatListItemAvatar, MatListItemIcon, MatListSubheaderCssMatStyler, MatDividerModule, MatListItemLine, MatListItemTitle, MatListItemMeta]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -1569,7 +1566,7 @@ class MatListModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatListModule,
-    imports: [ObserversModule, MatRippleModule, MatPseudoCheckboxModule, BidiModule, MatDividerModule]
+    imports: [BidiModule, MatDividerModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -1580,7 +1577,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [ObserversModule, MatRippleModule, MatPseudoCheckboxModule, MatList, MatActionList, MatNavList, MatSelectionList, MatListItem, MatListOption, MatListSubheaderCssMatStyler, MatListItemAvatar, MatListItemIcon, MatListItemLine, MatListItemTitle, MatListItemMeta],
+      imports: [MatList, MatActionList, MatNavList, MatSelectionList, MatListItem, MatListOption, MatListSubheaderCssMatStyler, MatListItemAvatar, MatListItemIcon, MatListItemLine, MatListItemTitle, MatListItemMeta],
       exports: [BidiModule, MatList, MatActionList, MatNavList, MatSelectionList, MatListItem, MatListOption, MatListItemAvatar, MatListItemIcon, MatListSubheaderCssMatStyler, MatDividerModule, MatListItemLine, MatListItemTitle, MatListItemMeta]
     }]
   }]

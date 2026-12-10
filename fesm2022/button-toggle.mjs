@@ -10,7 +10,6 @@ import { _StructuralStylesLoader } from './_structural-styles-chunk.mjs';
 import { MatRipple } from './_ripple-chunk.mjs';
 import { MatPseudoCheckbox } from './_pseudo-checkbox-chunk.mjs';
 import { _animationsDisabled } from './_animation-chunk.mjs';
-import { MatRippleModule } from './_ripple-module-chunk.mjs';
 import '@angular/cdk/platform';
 import '@angular/cdk/coercion';
 import '@angular/cdk/layout';
@@ -758,7 +757,7 @@ class MatButtonToggleModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatButtonToggleModule,
-    imports: [MatRippleModule, MatButtonToggleGroup, MatButtonToggle],
+    imports: [MatButtonToggleGroup, MatButtonToggle],
     exports: [BidiModule, MatButtonToggleGroup, MatButtonToggle]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -766,7 +765,7 @@ class MatButtonToggleModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatButtonToggleModule,
-    imports: [MatRippleModule, MatButtonToggle, BidiModule]
+    imports: [MatButtonToggle, BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -777,7 +776,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [MatRippleModule, MatButtonToggleGroup, MatButtonToggle],
+      imports: [MatButtonToggleGroup, MatButtonToggle],
       exports: [BidiModule, MatButtonToggleGroup, MatButtonToggle]
     }]
   }]

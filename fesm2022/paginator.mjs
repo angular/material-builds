@@ -3,12 +3,10 @@ import { Service, InjectionToken, inject, ChangeDetectorRef, numberAttribute, Ev
 import { _IdGenerator } from '@angular/cdk/a11y';
 import { Subject, ReplaySubject } from 'rxjs';
 import { MatFormField } from './_form-field-chunk.mjs';
-import { MatSelect, MatSelectModule } from './select.mjs';
+import { MatSelect } from './_select-chunk.mjs';
 import { MatOption } from './_option-chunk.mjs';
 import { MatIconButton } from './_icon-button-chunk.mjs';
 import { MatTooltip } from './_tooltip-chunk.mjs';
-import { MatTooltipModule } from './tooltip.mjs';
-import { MatButtonModule } from './button.mjs';
 import '@angular/cdk/bidi';
 import '@angular/cdk/coercion';
 import '@angular/cdk/platform';
@@ -25,15 +23,11 @@ import '@angular/cdk/scrolling';
 import '@angular/forms';
 import './_error-options-chunk.mjs';
 import './_error-state-chunk.mjs';
-import './form-field.mjs';
-import '@angular/cdk/observers';
-import './_option-module-chunk.mjs';
-import './_ripple-module-chunk.mjs';
 import './_ripple-chunk.mjs';
 import '@angular/cdk/private';
-import './_pseudo-checkbox-module-chunk.mjs';
 import './_pseudo-checkbox-chunk.mjs';
 import './_structural-styles-chunk.mjs';
+import './_button-base-chunk.mjs';
 import './_ripple-loader-chunk.mjs';
 import '@angular/cdk/portal';
 
@@ -411,7 +405,7 @@ class MatPaginatorModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatPaginatorModule,
-    imports: [MatButtonModule, MatSelectModule, MatTooltipModule, MatPaginator],
+    imports: [MatPaginator],
     exports: [MatPaginator]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -419,7 +413,7 @@ class MatPaginatorModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatPaginatorModule,
-    imports: [MatButtonModule, MatSelectModule, MatTooltipModule, MatPaginator]
+    imports: [MatPaginator]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -430,7 +424,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [MatButtonModule, MatSelectModule, MatTooltipModule, MatPaginator],
+      imports: [MatPaginator],
       exports: [MatPaginator]
     }]
   }]

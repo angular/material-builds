@@ -4,19 +4,18 @@ import { _IdGenerator, LiveAnnouncer } from '@angular/cdk/a11y';
 import { BreakpointObserver, Breakpoints } from '@angular/cdk/layout';
 import { OverlayConfig, createGlobalPositionStrategy, createOverlayRef, OverlayModule } from '@angular/cdk/overlay';
 import { Subject, of } from 'rxjs';
-import { MatButton, MatButtonModule } from './button.mjs';
+import { MatButton } from './_button-chunk.mjs';
 import { Platform } from '@angular/cdk/platform';
-import { BasePortalOutlet, CdkPortalOutlet, ComponentPortal, TemplatePortal, PortalModule } from '@angular/cdk/portal';
+import { BasePortalOutlet, CdkPortalOutlet, ComponentPortal, TemplatePortal } from '@angular/cdk/portal';
 import { _animationsDisabled } from './_animation-chunk.mjs';
 import { takeUntil } from 'rxjs/operators';
 import { BidiModule } from '@angular/cdk/bidi';
-import './_icon-button-chunk.mjs';
+import './_button-base-chunk.mjs';
 import '@angular/cdk/private';
 import './_ripple-loader-chunk.mjs';
 import './_ripple-chunk.mjs';
 import '@angular/cdk/coercion';
 import './_structural-styles-chunk.mjs';
-import './_ripple-module-chunk.mjs';
 
 const MAX_TIMEOUT = Math.pow(2, 31) - 1;
 class MatSnackBarRef {
@@ -779,7 +778,7 @@ class MatSnackBarModule {
     version: "22.3.2",
     ngImport: i0,
     type: MatSnackBarModule,
-    imports: [OverlayModule, PortalModule, MatButtonModule, SimpleSnackBar, MatSnackBarContainer, MatSnackBarLabel, MatSnackBarActions, MatSnackBarAction],
+    imports: [OverlayModule, SimpleSnackBar, MatSnackBarContainer, MatSnackBarLabel, MatSnackBarActions, MatSnackBarAction],
     exports: [BidiModule, MatSnackBarContainer, MatSnackBarLabel, MatSnackBarActions, MatSnackBarAction]
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
@@ -788,7 +787,7 @@ class MatSnackBarModule {
     ngImport: i0,
     type: MatSnackBarModule,
     providers: [MatSnackBar],
-    imports: [OverlayModule, PortalModule, MatButtonModule, SimpleSnackBar, BidiModule]
+    imports: [OverlayModule, SimpleSnackBar, BidiModule]
   });
 }
 i0.ɵɵngDeclareClassMetadata({
@@ -799,7 +798,7 @@ i0.ɵɵngDeclareClassMetadata({
   decorators: [{
     type: NgModule,
     args: [{
-      imports: [OverlayModule, PortalModule, MatButtonModule, SimpleSnackBar, ...DIRECTIVES],
+      imports: [OverlayModule, SimpleSnackBar, ...DIRECTIVES],
       exports: [BidiModule, ...DIRECTIVES],
       providers: [MatSnackBar]
     }]

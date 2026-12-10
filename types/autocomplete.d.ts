@@ -1,6 +1,6 @@
 import * as i0 from '@angular/core';
 import { InjectionToken, AfterContentInit, OnDestroy, TemplateRef, ElementRef, QueryList, EventEmitter, AfterViewInit, OnChanges, SimpleChanges } from '@angular/core';
-import * as i2 from '@angular/cdk/overlay';
+import * as i1 from '@angular/cdk/overlay';
 import { ScrollStrategy } from '@angular/cdk/overlay';
 import { MatOptionModule } from './core.js';
 import { ThemePalette } from './core.js';
@@ -9,12 +9,8 @@ import { MatOptionSelectionChange } from './core.js';
 import { ActiveDescendantKeyManager } from '@angular/cdk/a11y';
 import { ControlValueAccessor } from '@angular/forms';
 import { Observable } from 'rxjs';
-import * as i1 from '@angular/cdk/scrolling';
-import * as i2$1 from '@angular/cdk/bidi';
-import './_ripple-module-chunk.js';
-import './_ripple-chunk.js';
-import '@angular/cdk/platform';
-import './_pseudo-checkbox-module-chunk.js';
+import * as i1$1 from '@angular/cdk/scrolling';
+import * as i2 from '@angular/cdk/bidi';
 
 /** Event object that is emitted when an autocomplete option is selected. */
 declare class MatAutocompleteSelectedEvent {
@@ -383,7 +379,7 @@ declare class MatAutocompleteTrigger implements ControlValueAccessor, AfterViewI
 
 declare class MatAutocompleteModule {
     static ɵfac: i0.ɵɵFactoryDeclaration<MatAutocompleteModule, never>;
-    static ɵmod: i0.ɵɵNgModuleDeclaration<MatAutocompleteModule, never, [typeof i2.OverlayModule, typeof MatOptionModule, typeof MatAutocomplete, typeof MatAutocompleteTrigger, typeof MatAutocompleteOrigin], [typeof i1.CdkScrollableModule, typeof MatAutocomplete, typeof MatOptionModule, typeof i2$1.BidiModule, typeof MatAutocompleteTrigger, typeof MatAutocompleteOrigin]>;
+    static ɵmod: i0.ɵɵNgModuleDeclaration<MatAutocompleteModule, never, [typeof i1.OverlayModule, typeof MatOptionModule, typeof MatAutocomplete, typeof MatAutocompleteTrigger, typeof MatAutocompleteOrigin], [typeof i1$1.CdkScrollableModule, typeof MatAutocomplete, typeof MatOptionModule, typeof i2.BidiModule, typeof MatAutocompleteTrigger, typeof MatAutocompleteOrigin]>;
     static ɵinj: i0.ɵɵInjectorDeclaration<MatAutocompleteModule>;
 }
 
