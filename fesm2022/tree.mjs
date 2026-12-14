@@ -440,7 +440,7 @@ class MatTree extends CdkTree {
     exportAs: ["matTree"],
     usesInheritance: true,
     ngImport: i0,
-    template: `<ng-container matTreeNodeOutlet></ng-container>`,
+    template: `<ng-container matTreeNodeOutlet />`,
     isInline: true,
     styles: [".mat-tree {\n  display: block;\n  background-color: var(--mat-tree-container-background-color, var(--mat-sys-surface));\n}\n\n.mat-tree-node,\n.mat-nested-tree-node {\n  color: var(--mat-tree-node-text-color, var(--mat-sys-on-surface));\n  font-family: var(--mat-tree-node-text-font, var(--mat-sys-body-large-font));\n  font-size: var(--mat-tree-node-text-size, var(--mat-sys-body-large-size));\n  font-weight: var(--mat-tree-node-text-weight, var(--mat-sys-body-large-weight));\n}\n\n.mat-tree-node {\n  display: flex;\n  align-items: center;\n  flex: 1;\n  word-wrap: break-word;\n  min-height: var(--mat-tree-node-min-height, 48px);\n}\n\n.mat-nested-tree-node {\n  border-bottom-width: 0;\n}\n"],
     dependencies: [{
@@ -462,7 +462,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'mat-tree',
       exportAs: 'matTree',
-      template: `<ng-container matTreeNodeOutlet></ng-container>`,
+      template: `<ng-container matTreeNodeOutlet />`,
       host: {
         'class': 'mat-tree'
       },
