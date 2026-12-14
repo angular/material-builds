@@ -1,6 +1,6 @@
 {
   "name": "@angular/material",
-  "version": "22.3.3+sha-a5c6169",
+  "version": "22.3.3+sha-a762c6a",
   "description": "Angular Material",
   "repository": {
     "type": "git",
@@ -353,7 +353,7 @@
     }
   },
   "peerDependencies": {
-    "@angular/cdk": "22.3.3+sha-a5c6169",
+    "@angular/cdk": "22.3.3+sha-a762c6a",
     "@angular/core": "^22.0.0 || ^23.0.0",
     "@angular/common": "^22.0.0 || ^23.0.0",
     "@angular/forms": "^22.0.0 || ^23.0.0",
