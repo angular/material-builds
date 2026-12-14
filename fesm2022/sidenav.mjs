@@ -91,7 +91,7 @@ class MatDrawerContent extends CdkScrollable {
     }],
     usesInheritance: true,
     ngImport: i0,
-    template: '<ng-content></ng-content>',
+    template: '<ng-content />',
     isInline: true,
     encapsulation: i0.ViewEncapsulation.None
   });
@@ -105,7 +105,7 @@ i0.ɵɵngDeclareClassMetadata({
     type: Component,
     args: [{
       selector: 'mat-drawer-content',
-      template: '<ng-content></ng-content>',
+      template: '<ng-content />',
       host: {
         'class': 'mat-drawer-content',
         '[style.margin-left.px]': '_container._contentMargins.left',
@@ -467,7 +467,7 @@ class MatDrawer {
     }],
     exportAs: ["matDrawer"],
     ngImport: i0,
-    template: "<div class=\"mat-drawer-inner-container\" cdkScrollable #content>\r\n  <ng-content></ng-content>\r\n</div>\r\n",
+    template: "<div class=\"mat-drawer-inner-container\" cdkScrollable #content>\r\n  <ng-content/>\r\n</div>\r\n",
     dependencies: [{
       kind: "directive",
       type: CdkScrollable,
@@ -498,7 +498,7 @@ i0.ɵɵngDeclareClassMetadata({
       },
       encapsulation: ViewEncapsulation.None,
       imports: [CdkScrollable],
-      template: "<div class=\"mat-drawer-inner-container\" cdkScrollable #content>\r\n  <ng-content></ng-content>\r\n</div>\r\n"
+      template: "<div class=\"mat-drawer-inner-container\" cdkScrollable #content>\r\n  <ng-content/>\r\n</div>\r\n"
     }]
   }],
   ctorParameters: () => [],
@@ -898,7 +898,7 @@ class MatSidenavContent extends MatDrawerContent {
     }],
     usesInheritance: true,
     ngImport: i0,
-    template: '<ng-content></ng-content>',
+    template: '<ng-content />',
     isInline: true,
     encapsulation: i0.ViewEncapsulation.None
   });
@@ -912,7 +912,7 @@ i0.ɵɵngDeclareClassMetadata({
     type: Component,
     args: [{
       selector: 'mat-sidenav-content',
-      template: '<ng-content></ng-content>',
+      template: '<ng-content />',
       host: {
         'class': 'mat-drawer-content mat-sidenav-content'
       },
@@ -989,7 +989,7 @@ class MatSidenav extends MatDrawer {
     exportAs: ["matSidenav"],
     usesInheritance: true,
     ngImport: i0,
-    template: "<div class=\"mat-drawer-inner-container\" cdkScrollable #content>\r\n  <ng-content></ng-content>\r\n</div>\r\n",
+    template: "<div class=\"mat-drawer-inner-container\" cdkScrollable #content>\r\n  <ng-content/>\r\n</div>\r\n",
     dependencies: [{
       kind: "directive",
       type: CdkScrollable,
@@ -1026,7 +1026,7 @@ i0.ɵɵngDeclareClassMetadata({
         provide: MatDrawer,
         useExisting: MatSidenav
       }],
-      template: "<div class=\"mat-drawer-inner-container\" cdkScrollable #content>\r\n  <ng-content></ng-content>\r\n</div>\r\n"
+      template: "<div class=\"mat-drawer-inner-container\" cdkScrollable #content>\r\n  <ng-content/>\r\n</div>\r\n"
     }]
   }],
   propDecorators: {
