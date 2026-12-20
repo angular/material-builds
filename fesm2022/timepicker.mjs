@@ -239,9 +239,6 @@ class MatTimepicker {
     this._onOpenRender?.destroy();
     this._overlayRef?.dispose();
   }
-  _getOverlayHost() {
-    return this._overlayRef?.hostElement;
-  }
   _selectValue(option) {
     this.close();
     this._keyManager.setActiveItem(option);
@@ -714,10 +711,10 @@ class MatTimepickerInput {
       return;
     }
     const target = _getEventTarget(event);
-    const overlayHost = this.timepicker()._getOverlayHost();
-    if (!target || !overlayHost || !overlayHost.contains(target)) {
-      this.timepicker().open();
+    if (target && (target.tagName === 'MAT-OPTION' || target.classList.contains('cdk-overlay-backdrop') || target.closest('.mat-timepicker-panel'))) {
+      return;
     }
+    this.timepicker().open();
   };
   _handleInput(event) {
     const value = event.target.value;
