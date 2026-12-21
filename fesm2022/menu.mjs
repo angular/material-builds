@@ -84,6 +84,11 @@ class MatMenuItem {
       event.stopPropagation();
     }
   }
+  _preventDisabledLink(event) {
+    if (this._isAnchor && this.disabled) {
+      event.preventDefault();
+    }
+  }
   _handleMouseEnter() {
     this._hovered.next(this);
   }
@@ -129,6 +134,9 @@ class MatMenuItem {
     host: {
       listeners: {
         "click": "_checkDisabled($event)",
+        "auxclick": "_preventDisabledLink($event)",
+        "contextmenu": "_preventDisabledLink($event)",
+        "dragstart": "_preventDisabledLink($event)",
         "mouseenter": "_handleMouseEnter()"
       },
       properties: {
@@ -177,6 +185,9 @@ i0.ɵɵngDeclareClassMetadata({
         '[class.mat-mdc-menu-item-disabled]': 'disabled',
         '[class.mat-mdc-menu-item-disabled-interactive]': 'disabledInteractive',
         '(click)': '_checkDisabled($event)',
+        '(auxclick)': '_preventDisabledLink($event)',
+        '(contextmenu)': '_preventDisabledLink($event)',
+        '(dragstart)': '_preventDisabledLink($event)',
         '(mouseenter)': '_handleMouseEnter()'
       },
       encapsulation: ViewEncapsulation.None,

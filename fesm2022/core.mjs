@@ -23,7 +23,7 @@ import '@angular/cdk/platform';
 import '@angular/cdk/coercion';
 import 'rxjs/operators';
 
-const VERSION = new Version('22.3.4+sha-ed3eb5f');
+const VERSION = new Version('22.3.4+sha-24bdb53');
 
 const ISO_8601_REGEX = /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|(?:(?:\+|-)\d{2}:\d{2}))?)?$/;
 const TIME_REGEX = /^(\d?\d)[:.](\d?\d)(?:[:.](\d?\d))?\s*(AM|PM)?$/i;
@@ -242,6 +242,9 @@ class NativeDateAdapter extends DateAdapter {
       const minutes = parseInt(parsed[2]);
       let seconds = parsed[3] == null ? undefined : parseInt(parsed[3]);
       const amPm = parsed[4];
+      if (amPm && hours > 12) {
+        return null;
+      }
       if (hours === 12) {
         hours = amPm === 'AM' ? 0 : hours;
       } else if (amPm === 'PM') {
