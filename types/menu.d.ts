@@ -132,6 +132,11 @@ declare class MatMenuItem implements FocusableOption, AfterViewInit, OnDestroy {
     _getHostElement(): HTMLElement;
     /** Prevents the default element actions if it is disabled. */
     _checkDisabled(event: Event): void;
+    /**
+     * Prevents the ways of following a disabled link that don't go through `click`:
+     * middle-click, the browser's link context menu and dragging the link.
+     */
+    _preventDisabledLink(event: Event): void;
     /** Emits to the hover stream. */
     _handleMouseEnter(): void;
     /** Gets the label to be used when determining whether the option should be focused. */
