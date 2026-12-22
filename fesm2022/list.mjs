@@ -809,6 +809,9 @@ class MatListOption extends MatListItemBase {
       this.selected = false;
     }
     this._value = newValue;
+    if (this._inputsInitialized && this._isInListValue()) {
+      this._setSelected(true);
+    }
   }
   _value;
   get selected() {
@@ -826,8 +829,7 @@ class MatListOption extends MatListItemBase {
   _selected = false;
   _inputsInitialized = false;
   ngOnInit() {
-    const list = this._selectionList;
-    if (list._value && list._value.some(value => list.compareWith(this._value, value))) {
+    if (this._isInListValue()) {
       this._setSelected(true);
     }
     const wasSelected = this._selected;
@@ -838,6 +840,10 @@ class MatListOption extends MatListItemBase {
       }
     });
     this._inputsInitialized = true;
+  }
+  _isInListValue() {
+    const list = this._selectionList;
+    return Array.isArray(list._value) && list._value.some(value => list.compareWith(this._value, value));
   }
   ngOnDestroy() {
     super.ngOnDestroy();

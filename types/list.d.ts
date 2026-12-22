@@ -306,6 +306,8 @@ declare class MatListOption extends MatListItemBase implements ListOption, OnIni
      */
     private _inputsInitialized;
     ngOnInit(): void;
+    /** Whether the value of the option is part of the value of the selection list. */
+    private _isInListValue;
     ngOnDestroy(): void;
     /** Toggles the selection state of the option. */
     toggle(): void;
