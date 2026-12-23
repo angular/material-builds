@@ -23,7 +23,7 @@ import '@angular/cdk/platform';
 import '@angular/cdk/coercion';
 import 'rxjs/operators';
 
-const VERSION = new Version('22.4.0-next.3+sha-e3ae17b');
+const VERSION = new Version('22.4.0-next.4+sha-0f7d08a');
 
 const ISO_8601_REGEX = /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|(?:(?:\+|-)\d{2}:\d{2}))?)?$/;
 const TIME_REGEX = /^(\d?\d)[:.](\d?\d)(?:[:.](\d?\d))?\s*(AM|PM)?$/i;
