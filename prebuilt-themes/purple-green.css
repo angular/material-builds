@@ -2193,7 +2193,7 @@ html {
 .mat-typography .mat-h1,
 .mat-typography .mat-headline-5,
 .mat-typography h1 {
-  font: 400 24px / 32px Roboto, sans-serif;
+  font: 400 24px/32px Roboto, sans-serif;
   letter-spacing: normal;
   margin: 0 0 16px;
 }
@@ -2203,7 +2203,7 @@ html {
 .mat-typography .mat-h2,
 .mat-typography .mat-headline-6,
 .mat-typography h2 {
-  font: 500 20px / 32px Roboto, sans-serif;
+  font: 500 20px/32px Roboto, sans-serif;
   letter-spacing: 0.0125em;
   margin: 0 0 16px;
 }
@@ -2213,7 +2213,7 @@ html {
 .mat-typography .mat-h3,
 .mat-typography .mat-subtitle-1,
 .mat-typography h3 {
-  font: 400 16px / 28px Roboto, sans-serif;
+  font: 400 16px/28px Roboto, sans-serif;
   letter-spacing: 0.009375em;
   margin: 0 0 16px;
 }
@@ -2223,7 +2223,7 @@ html {
 .mat-typography .mat-h4,
 .mat-typography .mat-body-1,
 .mat-typography h4 {
-  font: 400 16px / 24px Roboto, sans-serif;
+  font: 400 16px/24px Roboto, sans-serif;
   letter-spacing: 0.03125em;
   margin: 0 0 16px;
 }
@@ -2231,14 +2231,14 @@ html {
 .mat-h5,
 .mat-typography .mat-h5,
 .mat-typography h5 {
-  font: 400 calc(14px * 0.83) / 20px Roboto, sans-serif;
+  font: 400 calc(14px * 0.83)/20px Roboto, sans-serif;
   margin: 0 0 12px;
 }
 
 .mat-h6,
 .mat-typography .mat-h6,
 .mat-typography h6 {
-  font: 400 calc(14px * 0.67) / 20px Roboto, sans-serif;
+  font: 400 calc(14px * 0.67)/20px Roboto, sans-serif;
   margin: 0 0 12px;
 }
 
@@ -2246,7 +2246,7 @@ html {
 .mat-subtitle-2,
 .mat-typography .mat-body-strong,
 .mat-typography .mat-subtitle-2 {
-  font: 500 14px / 22px Roboto, sans-serif;
+  font: 500 14px/22px Roboto, sans-serif;
   letter-spacing: 0.0071428571em;
 }
 
@@ -2255,7 +2255,7 @@ html {
 .mat-typography .mat-body,
 .mat-typography .mat-body-2,
 .mat-typography {
-  font: 400 14px / 20px Roboto, sans-serif;
+  font: 400 14px/20px Roboto, sans-serif;
   letter-spacing: 0.0178571429em;
 }
 .mat-body p,
@@ -2270,34 +2270,34 @@ html {
 .mat-caption,
 .mat-typography .mat-small,
 .mat-typography .mat-caption {
-  font: 400 12px / 20px Roboto, sans-serif;
+  font: 400 12px/20px Roboto, sans-serif;
   letter-spacing: 0.0333333333em;
 }
 
 .mat-headline-1,
 .mat-typography .mat-headline-1 {
-  font: 300 96px / 96px Roboto, sans-serif;
+  font: 300 96px/96px Roboto, sans-serif;
   letter-spacing: -0.015625em;
   margin: 0 0 56px;
 }
 
 .mat-headline-2,
 .mat-typography .mat-headline-2 {
-  font: 300 60px / 60px Roboto, sans-serif;
+  font: 300 60px/60px Roboto, sans-serif;
   letter-spacing: -0.0083333333em;
   margin: 0 0 64px;
 }
 
 .mat-headline-3,
 .mat-typography .mat-headline-3 {
-  font: 400 48px / 50px Roboto, sans-serif;
+  font: 400 48px/50px Roboto, sans-serif;
   letter-spacing: normal;
   margin: 0 0 64px;
 }
 
 .mat-headline-4,
 .mat-typography .mat-headline-4 {
-  font: 400 34px / 40px Roboto, sans-serif;
+  font: 400 34px/40px Roboto, sans-serif;
   letter-spacing: 0.0073529412em;
   margin: 0 0 64px;
 }
