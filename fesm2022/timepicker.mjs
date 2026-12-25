@@ -742,7 +742,7 @@ class MatTimepickerInput {
     }
     if (event.keyCode === ESCAPE && !hasModifierKey(event) && this.value() !== null) {
       event.preventDefault();
-      this.value.set(null);
+      this._assignUserSelection(null, true);
       this._formatValue(null);
     } else if (event.keyCode === DOWN_ARROW || event.keyCode === UP_ARROW) {
       event.preventDefault();
