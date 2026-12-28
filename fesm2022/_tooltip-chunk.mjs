@@ -245,6 +245,7 @@ class MatTooltip {
         return this._overlayRef;
       }
       this._detach();
+      this._overlayRef.dispose();
     }
     const scrollableAncestors = this._injector.get(ScrollDispatcher).getAncestorScrollContainers(this._elementRef);
     const panelClass = `${this._cssClassPrefix}-${PANEL_CLASS}`;
