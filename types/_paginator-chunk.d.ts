@@ -64,6 +64,12 @@ interface MatPaginatorDefaultOptions {
     pageSizeOptions?: number[];
     /** Whether to hide the page size selection UI from the user. */
     hidePageSize?: boolean;
+    /**
+     * Whether to hide the paginator when the data doesn't need to be paginated. Has no effect if the
+     * page size select is visible, because it would allow users to lock themselves out of the
+     * paginator. It's recommended to be used together with `hidePageSize: true`.
+     */
+    hideWhenEmpty?: boolean;
     /** Whether to show the first/last buttons UI to the user. */
     showFirstLastButtons?: boolean;
     /** The default form-field appearance to apply to the page size options selector. */
@@ -112,6 +118,12 @@ declare class MatPaginator implements OnInit, OnDestroy {
     private _pageSizeOptions;
     /** Whether to hide the page size selection UI from the user. */
     hidePageSize: boolean;
+    /**
+     * Whether to hide the paginator when the data doesn't need to be paginated. Has no effect if the
+     * page size select is visible, because it would allow users to lock themselves out of the
+     * paginator. It's recommended to be used together with `hidePageSize: true`.
+     */
+    hideWhenEmpty: boolean;
     /** Whether to show the first/last buttons UI to the user. */
     showFirstLastButtons: boolean;
     /** Used to configure the underlying `MatSelect` inside the paginator. */
@@ -124,7 +136,6 @@ declare class MatPaginator implements OnInit, OnDestroy {
     _displayedPageSizeOptions: number[];
     /** Emits when the paginator is initialized. */
     initialized: Observable<void>;
-    /** Inserted by Angular inject() migration for backwards compatibility */
     constructor();
     ngOnInit(): void;
     ngOnDestroy(): void;
@@ -171,11 +182,12 @@ declare class MatPaginator implements OnInit, OnDestroy {
      */
     protected _buttonClicked(targetIndex: number, isDisabled: boolean): void;
     static ɵfac: i0.ɵɵFactoryDeclaration<MatPaginator, never>;
-    static ɵcmp: i0.ɵɵComponentDeclaration<MatPaginator, "mat-paginator", ["matPaginator"], { "color": { "alias": "color"; "required": false; }; "pageIndex": { "alias": "pageIndex"; "required": false; }; "length": { "alias": "length"; "required": false; }; "pageSize": { "alias": "pageSize"; "required": false; }; "pageSizeOptions": { "alias": "pageSizeOptions"; "required": false; }; "hidePageSize": { "alias": "hidePageSize"; "required": false; }; "showFirstLastButtons": { "alias": "showFirstLastButtons"; "required": false; }; "selectConfig": { "alias": "selectConfig"; "required": false; }; "disabled": { "alias": "disabled"; "required": false; }; }, { "page": "page"; }, never, never, true, never>;
+    static ɵcmp: i0.ɵɵComponentDeclaration<MatPaginator, "mat-paginator", ["matPaginator"], { "color": { "alias": "color"; "required": false; }; "pageIndex": { "alias": "pageIndex"; "required": false; }; "length": { "alias": "length"; "required": false; }; "pageSize": { "alias": "pageSize"; "required": false; }; "pageSizeOptions": { "alias": "pageSizeOptions"; "required": false; }; "hidePageSize": { "alias": "hidePageSize"; "required": false; }; "hideWhenEmpty": { "alias": "hideWhenEmpty"; "required": false; }; "showFirstLastButtons": { "alias": "showFirstLastButtons"; "required": false; }; "selectConfig": { "alias": "selectConfig"; "required": false; }; "disabled": { "alias": "disabled"; "required": false; }; }, { "page": "page"; }, never, never, true, never>;
     static ngAcceptInputType_pageIndex: unknown;
     static ngAcceptInputType_length: unknown;
     static ngAcceptInputType_pageSize: unknown;
     static ngAcceptInputType_hidePageSize: unknown;
+    static ngAcceptInputType_hideWhenEmpty: unknown;
     static ngAcceptInputType_showFirstLastButtons: unknown;
     static ngAcceptInputType_disabled: unknown;
 }
