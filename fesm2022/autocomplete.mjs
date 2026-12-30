@@ -575,7 +575,7 @@ class MatAutocompleteTrigger {
       }
       if (!value) {
         this._clearPreviousSelectedOption(null, false);
-      } else if (this.panelOpen && !this.autocomplete.requireSelection) {
+      } else if (this.autocomplete && !this.autocomplete.requireSelection) {
         const selectedOption = this.autocomplete.options?.find(option => option.selected);
         if (selectedOption) {
           const display = this._getDisplayValue(selectedOption.value);
