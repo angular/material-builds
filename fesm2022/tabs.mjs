@@ -2191,15 +2191,19 @@ class MatTabLink extends InkBarItem {
     this._tabNavBar.focusIndex = this._tabNavBar._items.toArray().indexOf(this);
   }
   _handleKeydown(event) {
-    if (event.keyCode === SPACE || event.keyCode === ENTER) {
-      if (this.disabled) {
-        event.preventDefault();
-      } else if (this._tabNavBar.tabPanel) {
-        if (event.keyCode === SPACE) {
-          event.preventDefault();
-        }
-        this.elementRef.nativeElement.click();
-      }
+    if (event.keyCode !== SPACE && event.keyCode !== ENTER || !this._tabNavBar.tabPanel || hasModifierKey(event)) {
+      return;
+    }
+    if (this.disabled) {
+      event.preventDefault();
+      return;
+    }
+    const element = this.elementRef.nativeElement;
+    if (event.keyCode === SPACE) {
+      event.preventDefault();
+      element.click();
+    } else if (element.nodeName !== 'BUTTON' && (element.nodeName !== 'A' || !element.hasAttribute('href'))) {
+      element.click();
     }
   }
   _getAriaControls() {
